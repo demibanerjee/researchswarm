@@ -21,3 +21,10 @@ No live acquisition engine run has occurred. No live opportunity or performance 
 - Conduct multiple live iterations, report measured results and validate catalog.
 - Run full tests and frontend build, verify hosted CI.
 - Update README and roadmap only after acceptance.
+
+## Phase 3B incremental checkpoint (2026-11-28)
+The user requested small incremental implementation and smoke tests in chat, with comprehensive validation deferred to Work. Do not mark Phase 3 complete on this basis.
+
+Added bounded RSS/Atom, JSON job-list and HTML JobPosting adapters; HTTPS transport with exact URL admission, public-IP DNS checks, TLS validation, byte limits, timeout and no redirects; and a candidate-only pilot that reuses Phase 2 adaptive selection and pheromone evaporation. Added offline fixture tests. No positive reward is given before verification. Previous Phase 3A hosted CI passed (run 46144037319). Latest tests require separate CI verification.
+
+All registry entries remain pending. Open Models publishes an explicit reuse statement at https://open-models.org/jobs/index.html; its feed access policy remains to be checked. No live results claimed. Further work: source-specific approval, persistent pilot CLI and unified checkpoint, rate limiting/caching/retry policy, content-type validation, source graph expansion, verification and positive reward, live network smoke test. Security review of transport and untrusted input is required before production deployment.

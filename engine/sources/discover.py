@@ -3,6 +3,8 @@
 Candidates do not earn pheromone rewards until independent verification exists.
 """
 from random import Random
+from xml.etree.ElementTree import ParseError
+from http.client import HTTPException
 from engine.agents.run import node
 from engine.algorithms.selection import choose
 from engine.config.simulation import Tuning
@@ -39,7 +41,7 @@ def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch):
                 queue["items"][key].setdefault("title", candidate["title"])
                 event["candidates"].append(key)
             event["outcome"] = "acquired"
-        except (OSError, ValueError, RuntimeError, http_error) as exc:
+        except (OSError, ValueError, RuntimeError, HTTPException, ParseError) as exc:
             event["outcome"] = "error"
             event["error_type"] = type(exc).__name__
         event["cost"] = budget.spent - before
@@ -51,4 +53,3 @@ def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch):
     state["recent"] = recent[-tuning.window:]
     return {"day":day,"spent":budget.spent,"events":events}
 
-from http.client import HTTPException as http_error
