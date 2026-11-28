@@ -56,3 +56,5 @@ Add explicitly classified test/live snapshots and a fail-closed export helper. T
 
 ## Integration hardening checkpoint
 All three workflows at 718d9f9 passed. Added positive and adversarial in-memory export tests: matching verified record, permission revocation, altered title, missing history, stale evidence. Export now checks digest syntax, timestamp agreement, decision content and actual verification event. This is not proof against forged checkpoints; trusted operator review remains required. No synthetic data is persisted or published. Formal Phase 4 remains deferred; next UI work may expose only measured aggregate pilot results and the empty verified catalog as a development preview, not a production launch.
+
+Publication hardening CI initially found 61 passing tests and one failure: canonical record and queue evidence shared a mutable dictionary, allowing an in-memory edit to alter both. Separate them by deep copy at insertion; retain the adversarial regression test. Full security audit remains deferred.

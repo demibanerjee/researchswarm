@@ -4,6 +4,7 @@ Only an admitted official detail URL can supply evidence. A deadline is
 not by itself sufficient: require a research role, institution, dated
 posting and explicit application link on that same record.
 """
+from copy import deepcopy
 import hashlib
 import json
 import re
@@ -182,7 +183,7 @@ def process(queue, registry, budget, run_id, now=None, loader=fetch, records=Non
                         existing["provenance"].append(entry)
                 item["status"] = "duplicate"
             else:
-                records[key] = decision["record"]
+                records[key] = deepcopy(decision["record"])
         events.append({"id":item["id"],"status":item["status"],"reason":decision["reason"],
                        "cost":budget.spent-before,"canonical":decision.get("canonical")})
     Catalog.model_validate({"schema_version":1,"opportunities":list(records.values())})
