@@ -12,7 +12,7 @@ from engine.sources.admission import admitted, submit
 from engine.sources.adapters import extract
 from engine.sources.transport import Budget, fetch
 
-def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch, budget=None, finalize=True):
+def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch, budget=None, finalize=True, now=None):
     budget = Budget(limit) if budget is None else budget
     start_spent = budget.spent
     day = state.setdefault("day", 0)
@@ -38,7 +38,7 @@ def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch, budget=
         try:
             body = loader(registry[s], registry[s]["url"], budget)
             for candidate in extract(body, registry[s]["adapter"], registry[s]["url"]):
-                key = submit(queue, candidate["url"], s, "automatic")
+                key = submit(queue, candidate["url"], s, "automatic", now=now)
                 queue["items"][key].setdefault("title", candidate["title"])
                 event["candidates"].append(key)
             event["outcome"] = "acquired"

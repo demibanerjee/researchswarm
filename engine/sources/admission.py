@@ -24,14 +24,14 @@ def admitted(source, url):
 def empty_queue():
     return {"version": 1, "items": {}}
 
-def submit(queue, url, source_id, origin="submitted"):
+def submit(queue, url, source_id, origin="submitted", now=None):
     url = canonical_url(url)
     key = str(uuid5(NAMESPACE_URL, url))
     if key not in queue["items"]:
         queue["items"][key] = {
             "id": key, "url": url, "source_id": source_id,
             "origin": origin, "status": "pending",
-            "discovered_at": datetime.now(timezone.utc).isoformat(),
+            "discovered_at": (now or datetime.now(timezone.utc)).isoformat(),
         }
     return key
 

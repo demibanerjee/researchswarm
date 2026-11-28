@@ -32,7 +32,7 @@ def iteration(snapshot, registry, tuning, limit=5, now=None, loader=fetch):
     budget = Budget(limit)
     # Reserve at least one request for verification.
     acquisition = pilot(registry,state,queue,tuning,limit=limit//2,
-                        loader=loader,budget=budget,finalize=False)
+                        loader=loader,budget=budget,finalize=False,now=now)
     records, verification = process(queue,registry,budget,run_id,now,loader,new["records"])
     new["records"] = records
     costs, mass = defaultdict(int), defaultdict(float)

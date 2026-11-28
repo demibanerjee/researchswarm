@@ -29,7 +29,7 @@ def test_feedback_and_duplicate(tmp_path):
             return json.dumps(p).encode()
         return body
     path=tmp_path/"live.json.gz"
-    a=run(path,REG,T,2,loader=current)
+    a=run(path,REG,T,2,now=now,loader=current)
     assert a["history"][-1]["spent"]==2
     assert len(a["records"])==1
     assert a["history"][-1]["rewards"]["test"]["reward"]>0
