@@ -3,7 +3,7 @@
 No automatic publication or source admission. Registry review and fresh
 evidence are necessary; the caller must audit the snapshot's provenance.
 """
-import json
+import re
 import os
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -34,11 +34,17 @@ def export(snapshot, registry, now=None):
                 or source.get("publication_approved") is not True):
                 continue
             proof = decision.get("evidence", {})
-            if proof.get("source_url") != item["url"] or not proof.get("sha256"):
+            if proof.get("source_url") != item["url"] or not re.fullmatch(r"[0-9a-f]{64}", str(proof.get("sha256", ""))):
                 continue
             if not any(str(p.source_url)==item["url"] and p.run_id==proof.get("run_id") and p.source_id==item["source_id"] for p in record.provenance):
                 continue
-            if not any(row["run_id"]==proof.get("run_id") for row in snapshot["history"]):
+            if proof.get("checked_at") != record.last_verified_at.isoformat():
+                continue
+            # All fields except merged provenance must match the verified decision.
+            checked = Opportunity.model_validate(decision["record"])
+            if checked.model_dump(exclude={"provenance"}) != record.model_dump(exclude={"provenance"}):
+                continue
+            if not any(row["run_id"]==proof.get("run_id") and any(e.get("id")==item["id"] and e.get("canonical")==key and e.get("status")=="open" for e in row.get("verification",[])) for row in snapshot["history"]):
                 continue
             accepted.append(record)
             break
