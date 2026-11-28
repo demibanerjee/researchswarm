@@ -37,7 +37,7 @@ def fetch(source, url, budget, timeout=10):
     budget.charge()
     conn = PinnedHTTPS(p.hostname, 443, timeout=timeout)
     try:
-        conn.request("GET", (p.path or "/") + ("?" + p.query if p.query else ""), headers={"User-Agent":"ResearchSwarm/0.1", "Accept":"application/rss+xml, application/atom+xml, application/json, text/html, application/xml"})
+        conn.request("GET", (p.path or "/") + ("?" + p.query if p.query else ""), headers={"User-Agent":"ResearchSwarm/0.1", "Accept":"application/feed+json, application/rss+xml, application/atom+xml, application/json, text/html, application/xml, text/plain"})
         response = conn.getresponse()
         if response.status != 200:
             raise RuntimeError("HTTP status " + str(response.status))

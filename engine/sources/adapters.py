@@ -34,6 +34,17 @@ def extract(body, kind, base):
                 elif tag == "link" and child.get("rel", "alternate") == "alternate":
                     link = child.get("href") or child.text or ""
             add(title, link)
+    elif kind == "jsonfeed":
+        doc = json.loads(body)
+        if not isinstance(doc, dict) or not str(doc.get("version","")).startswith("https://jsonfeed.org/version/") or not isinstance(doc.get("items"),list):
+            raise ValueError("Invalid JSON Feed")
+        for item in doc["items"][:50]:
+            if not isinstance(item,dict):
+                continue
+            posting = item.get("_jobposting")
+            if not isinstance(posting,dict):
+                continue
+            add(posting.get("title") or item.get("title"), item.get("url"))
     elif kind in ("json", "html"):
         class Parser(HTMLParser):
             def __init__(self):

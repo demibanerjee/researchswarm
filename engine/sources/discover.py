@@ -21,7 +21,7 @@ def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch, budget=
     events = []
     eligible = []
     for key, source in registry.items():
-        if admitted(source, source["url"]) and source.get("adapter") in ("rss","atom","json","html"):
+        if admitted(source, source["url"]) and source.get("adapter") in ("rss","atom","json","html","jsonfeed"):
             n = nodes.setdefault(key, node(source["labels"], tuning))
             if n["last"] is None or day - n["last"] >= tuning.revisit_interval:
                 eligible.append(key)

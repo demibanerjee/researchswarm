@@ -1,0 +1,26 @@
+name: Specialist quantum feed pilot
+on:
+  push:
+    branches: [phase3-live-discovery]
+    paths: [.github/workflows/quantum-pilot.yml]
+permissions:
+  contents: read
+concurrency:
+  group: specialist-quantum-feed
+  cancel-in-progress: false
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e '.[test]'
+      - run: python -m pytest -q tests/test_jsonfeed.py tests/test_live_feedback.py
+      - run: python -m experiments.quantum_pilot
+      - uses: actions/upload-artifact@v4
+        with:
+          name: specialist-quantum-pilot
+          path: experiments/results/quantum-pilot/
