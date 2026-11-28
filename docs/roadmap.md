@@ -21,3 +21,6 @@ Open questions for review include acceptable coverage floors, confidence calibra
 - [ ] Preliminary publication integration and CI review.
 - [ ] Real vacancy verification, production source approval, multi-source experiment and full Work audit.
 Phase 3 remains open; see [report](phase3.md).
+
+## Approved visual direction
+Optics/quantum-first frontend, Roboto, white space, spectral gradients and procedural wavefield with reduced-motion support. Deployment is a development preview only; verified catalog remains empty. Formal benchmarking and real specialist-source verification are not complete.
