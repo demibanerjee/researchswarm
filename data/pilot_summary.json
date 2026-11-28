@@ -1,0 +1,12 @@
+{
+  "classification": "external acquisition pilot",
+  "date": "2026-11-28",
+  "source": "Open Models",
+  "source_url": "https://open-models.org/jobs/index.html",
+  "run_url": "https://github.com/demibanerjee/researchswarm/actions/runs/46149197583",
+  "requests": 2,
+  "candidates": 15,
+  "verified_open": 0,
+  "tau_before": 1,
+  "tau_after": 0.9
+}
