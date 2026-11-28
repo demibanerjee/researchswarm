@@ -1,0 +1,63 @@
+{
+  "world": {
+    "countries": [
+      "India",
+      "Brazil",
+      "Kenya",
+      "Japan",
+      "Canada",
+      "Ghana",
+      "Chile"
+    ],
+    "disciplines": [
+      "history",
+      "physics",
+      "medicine",
+      "design",
+      "economics",
+      "biology"
+    ],
+    "categories": [
+      "undergraduate",
+      "doctoral",
+      "postdoctoral",
+      "internship"
+    ],
+    "sources_per_institution": 2,
+    "multilabel_interval": 3,
+    "extra_links": 1,
+    "early_fraction": 0.5,
+    "seed": 731,
+    "sources": 32,
+    "visible": 12,
+    "days": 100,
+    "shift": 50,
+    "hot_probability": 0.93,
+    "cold_probability": 0.1,
+    "fetch_failure": 0.06,
+    "verification_failure": 0.08,
+    "duplicate_probability": 0.18,
+    "expired_probability": 0.14,
+    "unknown_date_probability": 0.12,
+    "max_age": 24,
+    "confidence_min": 0.72
+  },
+  "tuning": {
+    "epsilon": 0.25,
+    "rho": 0.1,
+    "alpha": 1.0,
+    "beta": 1.0,
+    "tau_min": 0.1,
+    "tau_max": 10.0,
+    "initial_tau": 1.0,
+    "window": 50,
+    "age_cap": 10,
+    "half_life": 30.0,
+    "unknown_freshness": 0.5,
+    "prior_success": 1.0,
+    "prior_failure": 1.0,
+    "revisit_interval": 1
+  },
+  "policy_seed": 481,
+  "requests_per_day": 8
+}

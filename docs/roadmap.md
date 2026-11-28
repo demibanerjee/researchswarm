@@ -1,19 +1,16 @@
 # Phase review checklist
 
 - [x] 1. Establish local Git foundation, model, config, documents, frontend build and test workflow.
-- [ ] 1. Verify independent public remote, pushed commit and hosted CI.
-- [ ] 2. Implement and evaluate simulation-only source selection and state transitions.
+- [x] 1. Verified public main at `206d868`. The [Phase 1 CI run](https://github.com/demibanerjee/researchswarm/actions/runs/46132355115) passed both contracts and frontend jobs.
+- [x] 2. Implement and evaluate simulation-only source selection and state transitions.
 - [ ] 3. Approve initial sources, verify real opportunities and record provenance.
 - [ ] 4. Run fixed, random and adaptive policies under matched budgets and publish results.
 - [ ] 5. Add search, filters, detail pages and a discovery dashboard tied to recorded runs.
 - [ ] 6. Schedule discovery, deploy Pages, check the public URL and add a portfolio link.
 - [ ] 7. Expand reviewed sources, community submission handling and authorized social distribution.
 
-## Phase 2 deliverables
-1. Introduce a seeded world generator with known publication events, a productivity shift and links revealed by visits.
-2. Persist source nodes, edges and visit events. Prove replay and interrupted-run recovery on a temporary snapshot.
-3. Implement selection, diversity weighting, credit assignment and evaporation. Test empty frontiers, zero reward, duplicate credit, bounded pheromones and exact request accounting.
-4. Replay a paired run before and after the productivity shift. Report sampling probabilities and observed allocation changes, even if yield falls. Keep simulation output visibly labeled and separate from public records.
+## Phase 2 checkpoint
 
-## Review questions
-How should a multilingual source covering many fields receive diversity credit? Should the initial primary endpoint prioritize verified yield or require minimum coverage before comparing yield? Which evidence is sufficient to mark an undated rolling call open? Freeze the first two decisions before a formal benchmark and resolve the third before live ingestion.
+The [simulation report](phase2.md) gives the recorded single-world results, limitations and replay commands. The primary endpoint is unique verified open calls per total request. Each source retains its discipline labels and fractional coverage credit. Report all four coverage dimensions alongside yield.
+
+Open questions for review include acceptable coverage floors, confidence calibration, handling rolling deadlines and which sources permit live acquisition. Phase 4 will evaluate uncertainty across independent worlds.

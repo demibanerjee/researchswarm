@@ -10,6 +10,7 @@ dependencies = ["pydantic==2.13.4"]
 
 [project.optional-dependencies]
 test = ["pytest==8.4.2"]
+simulation = ["matplotlib==3.10.8"]
 
 [tool.setuptools.packages.find]
 include = ["engine*"]

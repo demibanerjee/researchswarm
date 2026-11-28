@@ -1,0 +1,3526 @@
+{
+  "simulated": true,
+  "version": 1,
+  "trial": {
+    "world": {
+      "countries": [
+        "India",
+        "Brazil",
+        "Kenya",
+        "Japan",
+        "Canada",
+        "Ghana",
+        "Chile"
+      ],
+      "disciplines": [
+        "history",
+        "physics",
+        "medicine",
+        "design",
+        "economics",
+        "biology"
+      ],
+      "categories": [
+        "undergraduate",
+        "doctoral",
+        "postdoctoral",
+        "internship"
+      ],
+      "sources_per_institution": 2,
+      "multilabel_interval": 3,
+      "extra_links": 1,
+      "early_fraction": 0.5,
+      "seed": 731,
+      "sources": 32,
+      "visible": 12,
+      "days": 100,
+      "shift": 50,
+      "hot_probability": 0.93,
+      "cold_probability": 0.1,
+      "fetch_failure": 0.06,
+      "verification_failure": 0.08,
+      "duplicate_probability": 0.18,
+      "expired_probability": 0.14,
+      "unknown_date_probability": 0.12,
+      "max_age": 24,
+      "confidence_min": 0.72
+    },
+    "tuning": {
+      "epsilon": 0.25,
+      "rho": 0.1,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "tau_min": 0.1,
+      "tau_max": 10.0,
+      "initial_tau": 1.0,
+      "window": 50,
+      "age_cap": 10,
+      "half_life": 30.0,
+      "unknown_freshness": 0.5,
+      "prior_success": 1.0,
+      "prior_failure": 1.0,
+      "revisit_interval": 1
+    },
+    "policy_seed": 481,
+    "requests_per_day": 8
+  },
+  "policies": {
+    "adaptive": {
+      "requests": 800,
+      "unique": 194,
+      "yield_per_request": 0.2425,
+      "outcomes": {
+        "unique": 194,
+        "empty": 218,
+        "fetch_failed": 37,
+        "expired": 35,
+        "verification_failed": 26,
+        "budget_exhausted": 35
+      },
+      "halves": {
+        "before": {
+          "visits": 271,
+          "late_visits": 122,
+          "late_share": 0.45018450184501846,
+          "scouts": 78
+        },
+        "after": {
+          "visits": 274,
+          "late_visits": 152,
+          "late_share": 0.5547445255474452,
+          "scouts": 75
+        }
+      },
+      "diversity": {
+        "visits": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.800285765377612,
+            "fractional_counts": {
+              "Brazil": 90.0,
+              "Canada": 69.0,
+              "Chile": 81.0,
+              "Ghana": 69.0,
+              "India": 71.0,
+              "Japan": 85.0,
+              "Kenya": 80.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.4582123735322354,
+            "fractional_counts": {
+              "biology": 97.0,
+              "design": 32.0,
+              "economics": 120.0,
+              "history": 59.0,
+              "medicine": 97.0,
+              "physics": 140.0
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.9805607892313106,
+            "fractional_counts": {
+              "Simulated institute 0": 27.0,
+              "Simulated institute 1": 22.0,
+              "Simulated institute 10": 38.0,
+              "Simulated institute 11": 38.0,
+              "Simulated institute 12": 40.0,
+              "Simulated institute 13": 34.0,
+              "Simulated institute 14": 44.0,
+              "Simulated institute 15": 31.0,
+              "Simulated institute 2": 34.0,
+              "Simulated institute 3": 42.0,
+              "Simulated institute 4": 34.0,
+              "Simulated institute 5": 37.0,
+              "Simulated institute 6": 29.0,
+              "Simulated institute 7": 33.0,
+              "Simulated institute 8": 32.0,
+              "Simulated institute 9": 30.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9905685527117187,
+            "fractional_counts": {
+              "doctoral": 122.0,
+              "internship": 120.0,
+              "postdoctoral": 147.0,
+              "undergraduate": 156.0
+            }
+          }
+        },
+        "discoveries": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.775693324737153,
+            "fractional_counts": {
+              "Brazil": 38.0,
+              "Canada": 21.0,
+              "Chile": 32.0,
+              "Ghana": 20.0,
+              "India": 27.0,
+              "Japan": 30.0,
+              "Kenya": 26.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.452666626650113,
+            "fractional_counts": {
+              "biology": 38.0,
+              "design": 10.5,
+              "economics": 49.5,
+              "history": 21.0,
+              "medicine": 34.0,
+              "physics": 41.0
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.897991463416058,
+            "fractional_counts": {
+              "Simulated institute 0": 13.0,
+              "Simulated institute 1": 5.0,
+              "Simulated institute 10": 13.0,
+              "Simulated institute 11": 15.0,
+              "Simulated institute 12": 12.0,
+              "Simulated institute 13": 13.0,
+              "Simulated institute 14": 22.0,
+              "Simulated institute 15": 6.0,
+              "Simulated institute 2": 13.0,
+              "Simulated institute 3": 17.0,
+              "Simulated institute 4": 14.0,
+              "Simulated institute 5": 18.0,
+              "Simulated institute 6": 7.0,
+              "Simulated institute 7": 10.0,
+              "Simulated institute 8": 9.0,
+              "Simulated institute 9": 7.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.970904015585636,
+            "fractional_counts": {
+              "doctoral": 44.0,
+              "internship": 35.0,
+              "postdoctoral": 56.0,
+              "undergraduate": 59.0
+            }
+          }
+        }
+      },
+      "visited": 32,
+      "known": 32,
+      "edges": 63,
+      "days": [
+        {
+          "day": 0,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 5,
+          "scout": 1,
+          "early_tau": 0.9653236449476931,
+          "late_tau": 0.9333333333333332
+        },
+        {
+          "day": 1,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 1,
+          "early_tau": 0.971124710625262,
+          "late_tau": 0.8523076923076923
+        },
+        {
+          "day": 2,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 1,
+          "early_tau": 0.920139151110272,
+          "late_tau": 0.7837142857142858
+        },
+        {
+          "day": 3,
+          "requests": 8,
+          "visits": 6,
+          "unique": 0,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.8625001887993958,
+          "late_tau": 0.7249866666666668
+        },
+        {
+          "day": 4,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 2,
+          "early_tau": 0.8017809107659836,
+          "late_tau": 0.6524880000000002
+        },
+        {
+          "day": 5,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.7667546824164826,
+          "late_tau": 0.5872392000000002
+        },
+        {
+          "day": 6,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 3,
+          "early_tau": 0.6900792141748344,
+          "late_tau": 0.545005271385023
+        },
+        {
+          "day": 7,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.6644658010717831,
+          "late_tau": 0.49050474424652074
+        },
+        {
+          "day": 8,
+          "requests": 8,
+          "visits": 4,
+          "unique": 4,
+          "late_visits": 0,
+          "scout": 1,
+          "early_tau": 0.6495053670939368,
+          "late_tau": 0.4414542698218687
+        },
+        {
+          "day": 9,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.6014186439642524,
+          "late_tau": 0.3973088428396819
+        },
+        {
+          "day": 10,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 1,
+          "early_tau": 0.5687344906975158,
+          "late_tau": 0.3575779585557137
+        },
+        {
+          "day": 11,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 1,
+          "early_tau": 0.5272200987862913,
+          "late_tau": 0.38074014897428576
+        },
+        {
+          "day": 12,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.5093498102206487,
+          "late_tau": 0.35814474033692495
+        },
+        {
+          "day": 13,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 4,
+          "early_tau": 0.4772704943926662,
+          "late_tau": 0.32233026630323247
+        },
+        {
+          "day": 14,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 5,
+          "scout": 2,
+          "early_tau": 0.4446333691881545,
+          "late_tau": 0.29009723967290924
+        },
+        {
+          "day": 15,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 1,
+          "early_tau": 0.4372219606402176,
+          "late_tau": 0.2726169811001276
+        },
+        {
+          "day": 16,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.42412748240128306,
+          "late_tau": 0.24535528299011486
+        },
+        {
+          "day": 17,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.39915231864431805,
+          "late_tau": 0.2340429583258929
+        },
+        {
+          "day": 18,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 0,
+          "scout": 1,
+          "early_tau": 0.40640601852351776,
+          "late_tau": 0.2106386624933036
+        },
+        {
+          "day": 19,
+          "requests": 8,
+          "visits": 4,
+          "unique": 4,
+          "late_visits": 0,
+          "scout": 0,
+          "early_tau": 0.42767633378553144,
+          "late_tau": 0.18957479624397325
+        },
+        {
+          "day": 20,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.4065689168213408,
+          "late_tau": 0.18187213138554315
+        },
+        {
+          "day": 21,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.38247901563938774,
+          "late_tau": 0.1643511912764558
+        },
+        {
+          "day": 22,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 1,
+          "scout": 3,
+          "early_tau": 0.35531250463042047,
+          "late_tau": 0.15257661773286751
+        },
+        {
+          "day": 23,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 2,
+          "early_tau": 0.334005171248129,
+          "late_tau": 0.15648443979043336
+        },
+        {
+          "day": 24,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 3,
+          "early_tau": 0.35128738709564855,
+          "late_tau": 0.14655617767274245
+        },
+        {
+          "day": 25,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 1,
+          "early_tau": 0.34609321204585064,
+          "late_tau": 0.13824574176682064
+        },
+        {
+          "day": 26,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 1,
+          "early_tau": 0.3496458886964078,
+          "late_tau": 0.13129616759013857
+        },
+        {
+          "day": 27,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.3386389055091869,
+          "late_tau": 0.12504155083112473
+        },
+        {
+          "day": 28,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.3280141423291745,
+          "late_tau": 0.12838270803685142
+        },
+        {
+          "day": 29,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 3,
+          "early_tau": 0.329896058921666,
+          "late_tau": 0.13394274530017908
+        },
+        {
+          "day": 30,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.35251874169568825,
+          "late_tau": 0.12742347077016117
+        },
+        {
+          "day": 31,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 3,
+          "early_tau": 0.33459681005435754,
+          "late_tau": 0.12155612369314504
+        },
+        {
+          "day": 32,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.3436034416333913,
+          "late_tau": 0.11678943711524982
+        },
+        {
+          "day": 33,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 2,
+          "early_tau": 0.3457097213364188,
+          "late_tau": 0.11295465998943091
+        },
+        {
+          "day": 34,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.3376999218080346,
+          "late_tau": 0.12051430993860261
+        },
+        {
+          "day": 35,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 1,
+          "early_tau": 0.33687312541331493,
+          "late_tau": 0.11658787894474236
+        },
+        {
+          "day": 36,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 3,
+          "early_tau": 0.33329956965486013,
+          "late_tau": 0.1309256463946379
+        },
+        {
+          "day": 37,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 1,
+          "early_tau": 0.3347647426805403,
+          "late_tau": 0.12533308175517413
+        },
+        {
+          "day": 38,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 1,
+          "scout": 1,
+          "early_tau": 0.3191488246002656,
+          "late_tau": 0.12029977357965671
+        },
+        {
+          "day": 39,
+          "requests": 8,
+          "visits": 4,
+          "unique": 4,
+          "late_visits": 0,
+          "scout": 0,
+          "early_tau": 0.3674315999916771,
+          "late_tau": 0.11604055091453078
+        },
+        {
+          "day": 40,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.3331884399925094,
+          "late_tau": 0.12593882416734706
+        },
+        {
+          "day": 41,
+          "requests": 8,
+          "visits": 4,
+          "unique": 3,
+          "late_visits": 0,
+          "scout": 0,
+          "early_tau": 0.3492367428597919,
+          "late_tau": 0.12116695022564557
+        },
+        {
+          "day": 42,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 3,
+          "early_tau": 0.3560201633175399,
+          "late_tau": 0.117175255203081
+        },
+        {
+          "day": 43,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.34307933899562826,
+          "late_tau": 0.1135827296827729
+        },
+        {
+          "day": 44,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 1,
+          "early_tau": 0.3655285343690126,
+          "late_tau": 0.11076102875662658
+        },
+        {
+          "day": 45,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.3435099310763272,
+          "late_tau": 0.10843492588096393
+        },
+        {
+          "day": 46,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.3602731825378541,
+          "late_tau": 0.10634143329286753
+        },
+        {
+          "day": 47,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.3645913675304204,
+          "late_tau": 0.10445728996358078
+        },
+        {
+          "day": 48,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 2,
+          "early_tau": 0.3612814866244238,
+          "late_tau": 0.10276156096722269
+        },
+        {
+          "day": 49,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.34059718230357566,
+          "late_tau": 0.11329430444210487
+        },
+        {
+          "day": 50,
+          "requests": 8,
+          "visits": 4,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 3,
+          "early_tau": 0.3273505878540383,
+          "late_tau": 0.13395237284284642
+        },
+        {
+          "day": 51,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 1,
+          "scout": 3,
+          "early_tau": 0.2983655290686345,
+          "late_tau": 0.14493851431077556
+        },
+        {
+          "day": 52,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 2,
+          "early_tau": 0.27227897616177105,
+          "late_tau": 0.15811353220228197
+        },
+        {
+          "day": 53,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.24880107854559397,
+          "late_tau": 0.18836708712763647
+        },
+        {
+          "day": 54,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.22767097069103456,
+          "late_tau": 0.20763313740721906
+        },
+        {
+          "day": 55,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 1,
+          "early_tau": 0.2086538736219311,
+          "late_tau": 0.20522106939364113
+        },
+        {
+          "day": 56,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.19153848625973802,
+          "late_tau": 0.22604603416478997
+        },
+        {
+          "day": 57,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.17613463763376422,
+          "late_tau": 0.2187790745445725
+        },
+        {
+          "day": 58,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 3,
+          "early_tau": 0.16274566426556952,
+          "late_tau": 0.2320353843498892
+        },
+        {
+          "day": 59,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.15095197973928154,
+          "late_tau": 0.25033368508720716
+        },
+        {
+          "day": 60,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 3,
+          "early_tau": 0.14146609751113826,
+          "late_tau": 0.24218333934019032
+        },
+        {
+          "day": 61,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 2,
+          "early_tau": 0.13356948776002442,
+          "late_tau": 0.2467952056613679
+        },
+        {
+          "day": 62,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 1,
+          "early_tau": 0.126462538984022,
+          "late_tau": 0.2364252109049099
+        },
+        {
+          "day": 63,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.13984397918516167,
+          "late_tau": 0.23164436904528118
+        },
+        {
+          "day": 64,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 1,
+          "early_tau": 0.1327345812666455,
+          "late_tau": 0.2475253965853426
+        },
+        {
+          "day": 65,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.12676059751721847,
+          "late_tau": 0.2498753516694102
+        },
+        {
+          "day": 66,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.12158453776549662,
+          "late_tau": 0.23954719666152702
+        },
+        {
+          "day": 67,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11731003261419032,
+          "late_tau": 0.2325980736495595
+        },
+        {
+          "day": 68,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.11432902935277128,
+          "late_tau": 0.24495465102697792
+        },
+        {
+          "day": 69,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 1,
+          "early_tau": 0.12713051212025475,
+          "late_tau": 0.24306385261836688
+        },
+        {
+          "day": 70,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.12316746090822928,
+          "late_tau": 0.24399443075737834
+        },
+        {
+          "day": 71,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 3,
+          "early_tau": 0.11960071481740636,
+          "late_tau": 0.25033369312127746
+        },
+        {
+          "day": 72,
+          "requests": 8,
+          "visits": 7,
+          "unique": 0,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.11639064333566572,
+          "late_tau": 0.2284253238091497
+        },
+        {
+          "day": 73,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.11350157900209915,
+          "late_tau": 0.232501327947143
+        },
+        {
+          "day": 74,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.11090142110188923,
+          "late_tau": 0.25660241571135795
+        },
+        {
+          "day": 75,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 3,
+          "early_tau": 0.10856127899170032,
+          "late_tau": 0.25156728226968994
+        },
+        {
+          "day": 76,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.10645515109253029,
+          "late_tau": 0.27896739933301995
+        },
+        {
+          "day": 77,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.10455963598327725,
+          "late_tau": 0.3098783528872558
+        },
+        {
+          "day": 78,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.10285367238494954,
+          "late_tau": 0.3168831939202464
+        },
+        {
+          "day": 79,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 3,
+          "early_tau": 0.11588459201275139,
+          "late_tau": 0.30526914498960916
+        },
+        {
+          "day": 80,
+          "requests": 8,
+          "visits": 6,
+          "unique": 0,
+          "late_visits": 3,
+          "scout": 3,
+          "early_tau": 0.11363191094549811,
+          "late_tau": 0.2782608276491987
+        },
+        {
+          "day": 81,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.11164371985094831,
+          "late_tau": 0.2966165589750248
+        },
+        {
+          "day": 82,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.10985434786585348,
+          "late_tau": 0.30589157792809607
+        },
+        {
+          "day": 83,
+          "requests": 8,
+          "visits": 4,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.12016109162470133,
+          "late_tau": 0.2962561973267407
+        },
+        {
+          "day": 84,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 5,
+          "scout": 2,
+          "early_tau": 0.1175199824622312,
+          "late_tau": 0.29518057215556687
+        },
+        {
+          "day": 85,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 2,
+          "early_tau": 0.11514298421600808,
+          "late_tau": 0.30637957918787373
+        },
+        {
+          "day": 86,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11300368579440727,
+          "late_tau": 0.32967135902823197
+        },
+        {
+          "day": 87,
+          "requests": 8,
+          "visits": 4,
+          "unique": 4,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.11107831721496655,
+          "late_tau": 0.3501439170949922
+        },
+        {
+          "day": 88,
+          "requests": 8,
+          "visits": 6,
+          "unique": 0,
+          "late_visits": 2,
+          "scout": 1,
+          "early_tau": 0.1093454854934699,
+          "late_tau": 0.318254525385493
+        },
+        {
+          "day": 89,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 1,
+          "early_tau": 0.12133658147738088,
+          "late_tau": 0.322401914873293
+        },
+        {
+          "day": 90,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.1179529233296428,
+          "late_tau": 0.32167251655048423
+        },
+        {
+          "day": 91,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.11490763099667851,
+          "late_tau": 0.3221565811172797
+        },
+        {
+          "day": 92,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 2,
+          "early_tau": 0.11216686789701066,
+          "late_tau": 0.3400275723462418
+        },
+        {
+          "day": 93,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.1097001811073096,
+          "late_tau": 0.3228392516566896
+        },
+        {
+          "day": 94,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 3,
+          "early_tau": 0.10748016299657864,
+          "late_tau": 0.33611568566659245
+        },
+        {
+          "day": 95,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.10548214669692077,
+          "late_tau": 0.3346031512938937
+        },
+        {
+          "day": 96,
+          "requests": 8,
+          "visits": 5,
+          "unique": 0,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.1036839320272287,
+          "late_tau": 0.3017678361645043
+        },
+        {
+          "day": 97,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 2,
+          "early_tau": 0.10227352820843331,
+          "late_tau": 0.2849426718727711
+        },
+        {
+          "day": 98,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 2,
+          "early_tau": 0.10142117538758999,
+          "late_tau": 0.27816500738702965
+        },
+        {
+          "day": 99,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 1,
+          "early_tau": 0.100654057848831,
+          "late_tau": 0.29137390987801315
+        }
+      ]
+    },
+    "fixed": {
+      "requests": 800,
+      "unique": 176,
+      "yield_per_request": 0.22,
+      "outcomes": {
+        "fetch_failed": 41,
+        "empty": 246,
+        "unique": 176,
+        "expired": 39,
+        "budget_exhausted": 29,
+        "duplicate": 4,
+        "verification_failed": 23
+      },
+      "halves": {
+        "before": {
+          "visits": 274,
+          "late_visits": 138,
+          "late_share": 0.5036496350364964,
+          "scouts": 0
+        },
+        "after": {
+          "visits": 284,
+          "late_visits": 142,
+          "late_share": 0.5,
+          "scouts": 0
+        }
+      },
+      "diversity": {
+        "visits": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.800146583941411,
+            "fractional_counts": {
+              "Brazil": 88.0,
+              "Canada": 69.0,
+              "Chile": 71.0,
+              "Ghana": 72.0,
+              "India": 85.0,
+              "Japan": 86.0,
+              "Kenya": 87.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.450966038179671,
+            "fractional_counts": {
+              "biology": 87.0,
+              "design": 44.5,
+              "economics": 133.5,
+              "history": 50.5,
+              "medicine": 89.0,
+              "physics": 153.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.998880503818126,
+            "fractional_counts": {
+              "Simulated institute 0": 33.0,
+              "Simulated institute 1": 36.0,
+              "Simulated institute 10": 36.0,
+              "Simulated institute 11": 34.0,
+              "Simulated institute 12": 32.0,
+              "Simulated institute 13": 35.0,
+              "Simulated institute 14": 35.0,
+              "Simulated institute 15": 32.0,
+              "Simulated institute 2": 36.0,
+              "Simulated institute 3": 35.0,
+              "Simulated institute 4": 36.0,
+              "Simulated institute 5": 35.0,
+              "Simulated institute 6": 36.0,
+              "Simulated institute 7": 35.0,
+              "Simulated institute 8": 36.0,
+              "Simulated institute 9": 36.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9999536645093308,
+            "fractional_counts": {
+              "doctoral": 141.0,
+              "internship": 138.0,
+              "postdoctoral": 140.0,
+              "undergraduate": 139.0
+            }
+          }
+        },
+        "discoveries": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.78317402002075,
+            "fractional_counts": {
+              "Brazil": 30.0,
+              "Canada": 22.0,
+              "Chile": 25.0,
+              "Ghana": 20.0,
+              "India": 31.0,
+              "Japan": 19.0,
+              "Kenya": 29.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.468348713582103,
+            "fractional_counts": {
+              "biology": 24.0,
+              "design": 15.5,
+              "economics": 41.5,
+              "history": 17.5,
+              "medicine": 30.0,
+              "physics": 47.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.9497160391933446,
+            "fractional_counts": {
+              "Simulated institute 0": 10.0,
+              "Simulated institute 1": 10.0,
+              "Simulated institute 10": 15.0,
+              "Simulated institute 11": 11.0,
+              "Simulated institute 12": 11.0,
+              "Simulated institute 13": 9.0,
+              "Simulated institute 14": 14.0,
+              "Simulated institute 15": 7.0,
+              "Simulated institute 2": 7.0,
+              "Simulated institute 3": 11.0,
+              "Simulated institute 4": 12.0,
+              "Simulated institute 5": 6.0,
+              "Simulated institute 6": 10.0,
+              "Simulated institute 7": 15.0,
+              "Simulated institute 8": 12.0,
+              "Simulated institute 9": 16.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9979102979339574,
+            "fractional_counts": {
+              "doctoral": 45.0,
+              "internship": 40.0,
+              "postdoctoral": 45.0,
+              "undergraduate": 46.0
+            }
+          }
+        }
+      },
+      "visited": 32,
+      "known": 32,
+      "edges": 63,
+      "days": [
+        {
+          "day": 0,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.9739927337107698,
+          "late_tau": 0.911111111111111
+        },
+        {
+          "day": 1,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.9461394761678288,
+          "late_tau": 0.8753846153846154
+        },
+        {
+          "day": 2,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.9176909642574707,
+          "late_tau": 0.803
+        },
+        {
+          "day": 3,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.8703763811458618,
+          "late_tau": 0.7227
+        },
+        {
+          "day": 4,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.8370586795865445,
+          "late_tau": 0.6737346666666668
+        },
+        {
+          "day": 5,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.7704866714445068,
+          "late_tau": 0.6063612000000002
+        },
+        {
+          "day": 6,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.7232411637676555,
+          "late_tau": 0.5457250800000002
+        },
+        {
+          "day": 7,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.6865196643986095,
+          "late_tau": 0.4911525720000001
+        },
+        {
+          "day": 8,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.6178676979587485,
+          "late_tau": 0.4525988038386284
+        },
+        {
+          "day": 9,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.6252920585365054,
+          "late_tau": 0.4073389234547656
+        },
+        {
+          "day": 10,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.5783198531337611,
+          "late_tau": 0.40619221666495847
+        },
+        {
+          "day": 11,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.5476965596822223,
+          "late_tau": 0.36557299499846263
+        },
+        {
+          "day": 12,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.5386935280686178,
+          "late_tau": 0.32901569549861637
+        },
+        {
+          "day": 13,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.5174591739414364,
+          "late_tau": 0.29611412594875475
+        },
+        {
+          "day": 14,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.5009670765757133,
+          "late_tau": 0.26650271335387926
+        },
+        {
+          "day": 15,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.4858212118645904,
+          "late_tau": 0.23985244201849135
+        },
+        {
+          "day": 16,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.47885793628271156,
+          "late_tau": 0.2158671978166422
+        },
+        {
+          "day": 17,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.45295626669371414,
+          "late_tau": 0.194280478034978
+        },
+        {
+          "day": 18,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.4306422678925847,
+          "late_tau": 0.1748524302314802
+        },
+        {
+          "day": 19,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.3875780411033262,
+          "late_tau": 0.18596753885532202
+        },
+        {
+          "day": 20,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.4057110388596821,
+          "late_tau": 0.16737078496978983
+        },
+        {
+          "day": 21,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.3788072112130835,
+          "late_tau": 0.15139516136363027
+        },
+        {
+          "day": 22,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.37352987616187355,
+          "late_tau": 0.14969689509284798
+        },
+        {
+          "day": 23,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.3361768885456862,
+          "late_tau": 0.1527378712757682
+        },
+        {
+          "day": 24,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.35375762578811265,
+          "late_tau": 0.14255926600954383
+        },
+        {
+          "day": 25,
+          "requests": 8,
+          "visits": 5,
+          "unique": 0,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.3183818632093014,
+          "late_tau": 0.13392833940858945
+        },
+        {
+          "day": 26,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.30412664756608865,
+          "late_tau": 0.12653267848840308
+        },
+        {
+          "day": 27,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.29851629728813195,
+          "late_tau": 0.12075441063956277
+        },
+        {
+          "day": 28,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.2879713973931358,
+          "late_tau": 0.11555396957560649
+        },
+        {
+          "day": 29,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.26003717336996224,
+          "late_tau": 0.12375828255099765
+        },
+        {
+          "day": 30,
+          "requests": 8,
+          "visits": 4,
+          "unique": 3,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.26807557212642236,
+          "late_tau": 0.128606791113124
+        },
+        {
+          "day": 31,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.2650755980650183,
+          "late_tau": 0.12201860722417175
+        },
+        {
+          "day": 32,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.23981803825851647,
+          "late_tau": 0.13176845424569872
+        },
+        {
+          "day": 33,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.2627850577385506,
+          "late_tau": 0.12590178902700355
+        },
+        {
+          "day": 34,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.27473340776631366,
+          "late_tau": 0.12104727821899008
+        },
+        {
+          "day": 35,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.2706329185638392,
+          "late_tau": 0.13055052715071144
+        },
+        {
+          "day": 36,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.2752257231046823,
+          "late_tau": 0.12499547443564031
+        },
+        {
+          "day": 37,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.24957815079421405,
+          "late_tau": 0.1293807933936617
+        },
+        {
+          "day": 38,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.2658893821844085,
+          "late_tau": 0.12331771405429554
+        },
+        {
+          "day": 39,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.2818221255144738,
+          "late_tau": 0.11786094264886599
+        },
+        {
+          "day": 40,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.2732679689148799,
+          "late_tau": 0.11343941876072312
+        },
+        {
+          "day": 41,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 6,
+          "scout": 0,
+          "early_tau": 0.25874403533967016,
+          "late_tau": 0.11022047688465081
+        },
+        {
+          "day": 42,
+          "requests": 8,
+          "visits": 4,
+          "unique": 3,
+          "late_visits": 0,
+          "scout": 0,
+          "early_tau": 0.28447372435919427,
+          "late_tau": 0.10732342919618573
+        },
+        {
+          "day": 43,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.2713912829289227,
+          "late_tau": 0.10471608627656716
+        },
+        {
+          "day": 44,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.2709111291396764,
+          "late_tau": 0.11741364122406672
+        },
+        {
+          "day": 45,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.28176155519753415,
+          "late_tau": 0.12542432330462075
+        },
+        {
+          "day": 46,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.272873909129393,
+          "late_tau": 0.12928822829786407
+        },
+        {
+          "day": 47,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.2609890829214697,
+          "late_tau": 0.12448440546807767
+        },
+        {
+          "day": 48,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.2704642723410282,
+          "late_tau": 0.1201609649212699
+        },
+        {
+          "day": 49,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.25890159838732424,
+          "late_tau": 0.126814002026658
+        },
+        {
+          "day": 50,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.23377430481219102,
+          "late_tau": 0.1344605379472592
+        },
+        {
+          "day": 51,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.21164687433097193,
+          "late_tau": 0.16001184955074982
+        },
+        {
+          "day": 52,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.19173218689787475,
+          "late_tau": 0.16314148683873222
+        },
+        {
+          "day": 53,
+          "requests": 8,
+          "visits": 6,
+          "unique": 0,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.17380896820808728,
+          "late_tau": 0.153077338154859
+        },
+        {
+          "day": 54,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.1577334718716207,
+          "late_tau": 0.17445770980379546
+        },
+        {
+          "day": 55,
+          "requests": 8,
+          "visits": 7,
+          "unique": 0,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.14442781852861097,
+          "late_tau": 0.1620119388234159
+        },
+        {
+          "day": 56,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.1327627044254046,
+          "late_tau": 0.18831698162905966
+        },
+        {
+          "day": 57,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.1231440442690735,
+          "late_tau": 0.20588822806483786
+        },
+        {
+          "day": 58,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.11554933519104166,
+          "late_tau": 0.2202156778220229
+        },
+        {
+          "day": 59,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.10968388590418404,
+          "late_tau": 0.23522262657781207
+        },
+        {
+          "day": 60,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.105567348758391,
+          "late_tau": 0.25196750678632723
+        },
+        {
+          "day": 61,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.10257739951008049,
+          "late_tau": 0.2542491916740249
+        },
+        {
+          "day": 62,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.10098810327676859,
+          "late_tau": 0.24448473408680643
+        },
+        {
+          "day": 63,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.10026429294909173,
+          "late_tau": 0.2349949840229382
+        },
+        {
+          "day": 64,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.1,
+          "late_tau": 0.2223754271594146
+        },
+        {
+          "day": 65,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.1,
+          "late_tau": 0.21269960435084714
+        },
+        {
+          "day": 66,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.1,
+          "late_tau": 0.24788834378596505
+        },
+        {
+          "day": 67,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.11765937152683284,
+          "late_tau": 0.22434950940736856
+        },
+        {
+          "day": 68,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11526843437414956,
+          "late_tau": 0.237670429762003
+        },
+        {
+          "day": 69,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.11311659093673461,
+          "late_tau": 0.2701271843450291
+        },
+        {
+          "day": 70,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.11117993184306114,
+          "late_tau": 0.2694160479775633
+        },
+        {
+          "day": 71,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.10943693865875503,
+          "late_tau": 0.2690017381247444
+        },
+        {
+          "day": 72,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.10786824479287953,
+          "late_tau": 0.27702742704592676
+        },
+        {
+          "day": 73,
+          "requests": 8,
+          "visits": 8,
+          "unique": 0,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.10645642031359158,
+          "late_tau": 0.2502896074307173
+        },
+        {
+          "day": 74,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.10518577828223243,
+          "late_tau": 0.23983329878465423
+        },
+        {
+          "day": 75,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.10404220045400918,
+          "late_tau": 0.23833586495779777
+        },
+        {
+          "day": 76,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.10301298040860826,
+          "late_tau": 0.2487366787537041
+        },
+        {
+          "day": 77,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.10208668236774744,
+          "late_tau": 0.27528970776504635
+        },
+        {
+          "day": 78,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.1012530141309727,
+          "late_tau": 0.2736673629187986
+        },
+        {
+          "day": 79,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.10050271271787542,
+          "late_tau": 0.2624685136189914
+        },
+        {
+          "day": 80,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.1,
+          "late_tau": 0.24857524789877683
+        },
+        {
+          "day": 81,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.1,
+          "late_tau": 0.24958484471456543
+        },
+        {
+          "day": 82,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.1,
+          "late_tau": 0.272432915803872
+        },
+        {
+          "day": 83,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.1,
+          "late_tau": 0.2663328552608789
+        },
+        {
+          "day": 84,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.11457247220943398,
+          "late_tau": 0.25663323450687675
+        },
+        {
+          "day": 85,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.11249022498849058,
+          "late_tau": 0.2714165454606674
+        },
+        {
+          "day": 86,
+          "requests": 8,
+          "visits": 4,
+          "unique": 4,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.12246317598601195,
+          "late_tau": 0.29309290530672855
+        },
+        {
+          "day": 87,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.11896685838741075,
+          "late_tau": 0.27800644206393255
+        },
+        {
+          "day": 88,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11582017254866968,
+          "late_tau": 0.2712944633098304
+        },
+        {
+          "day": 89,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.11298815529380271,
+          "late_tau": 0.2788947059686314
+        },
+        {
+          "day": 90,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.12655225602423462,
+          "late_tau": 0.2727019815057706
+        },
+        {
+          "day": 91,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.12264703042181115,
+          "late_tau": 0.2716730684001326
+        },
+        {
+          "day": 92,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11913232737963003,
+          "late_tau": 0.28932167995876423
+        },
+        {
+          "day": 93,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.1355485328260338,
+          "late_tau": 0.2610145119628878
+        },
+        {
+          "day": 94,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.1301186795434304,
+          "late_tau": 0.265869021059125
+        },
+        {
+          "day": 95,
+          "requests": 8,
+          "visits": 7,
+          "unique": 0,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.12523181158908736,
+          "late_tau": 0.2399071189532125
+        },
+        {
+          "day": 96,
+          "requests": 8,
+          "visits": 5,
+          "unique": 0,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.12083363043017863,
+          "late_tau": 0.21752206094700047
+        },
+        {
+          "day": 97,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.11744624534683984,
+          "late_tau": 0.24749614123336894
+        },
+        {
+          "day": 98,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.11445162081215585,
+          "late_tau": 0.2652868228177758
+        },
+        {
+          "day": 99,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11175645873094027,
+          "late_tau": 0.2929159651526277
+        }
+      ]
+    },
+    "random": {
+      "requests": 800,
+      "unique": 181,
+      "yield_per_request": 0.22625,
+      "outcomes": {
+        "empty": 254,
+        "unique": 181,
+        "fetch_failed": 33,
+        "verification_failed": 21,
+        "budget_exhausted": 37,
+        "expired": 36
+      },
+      "halves": {
+        "before": {
+          "visits": 279,
+          "late_visits": 140,
+          "late_share": 0.5017921146953405,
+          "scouts": 0
+        },
+        "after": {
+          "visits": 283,
+          "late_visits": 141,
+          "late_share": 0.49823321554770317,
+          "scouts": 0
+        }
+      },
+      "diversity": {
+        "visits": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.781356537486629,
+            "fractional_counts": {
+              "Brazil": 90.0,
+              "Canada": 51.0,
+              "Chile": 77.0,
+              "Ghana": 70.0,
+              "India": 88.0,
+              "Japan": 87.0,
+              "Kenya": 99.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.431535536764827,
+            "fractional_counts": {
+              "biology": 77.0,
+              "design": 44.0,
+              "economics": 147.0,
+              "history": 44.5,
+              "medicine": 104.0,
+              "physics": 145.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.932687986005119,
+            "fractional_counts": {
+              "Simulated institute 0": 36.0,
+              "Simulated institute 1": 51.0,
+              "Simulated institute 10": 34.0,
+              "Simulated institute 11": 26.0,
+              "Simulated institute 12": 8.0,
+              "Simulated institute 13": 42.0,
+              "Simulated institute 14": 42.0,
+              "Simulated institute 15": 31.0,
+              "Simulated institute 2": 24.0,
+              "Simulated institute 3": 40.0,
+              "Simulated institute 4": 33.0,
+              "Simulated institute 5": 43.0,
+              "Simulated institute 6": 35.0,
+              "Simulated institute 7": 32.0,
+              "Simulated institute 8": 45.0,
+              "Simulated institute 9": 40.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9906753623169693,
+            "fractional_counts": {
+              "doctoral": 129.0,
+              "internship": 137.0,
+              "postdoctoral": 168.0,
+              "undergraduate": 128.0
+            }
+          }
+        },
+        "discoveries": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.7407964311171336,
+            "fractional_counts": {
+              "Brazil": 31.0,
+              "Canada": 14.0,
+              "Chile": 20.0,
+              "Ghana": 19.0,
+              "India": 28.0,
+              "Japan": 37.0,
+              "Kenya": 32.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.376139684711732,
+            "fractional_counts": {
+              "biology": 21.0,
+              "design": 16.5,
+              "economics": 60.5,
+              "history": 11.0,
+              "medicine": 35.0,
+              "physics": 37.0
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.8955065955797306,
+            "fractional_counts": {
+              "Simulated institute 0": 7.0,
+              "Simulated institute 1": 18.0,
+              "Simulated institute 10": 13.0,
+              "Simulated institute 11": 10.0,
+              "Simulated institute 12": 3.0,
+              "Simulated institute 13": 12.0,
+              "Simulated institute 14": 11.0,
+              "Simulated institute 15": 12.0,
+              "Simulated institute 2": 8.0,
+              "Simulated institute 3": 10.0,
+              "Simulated institute 4": 11.0,
+              "Simulated institute 5": 19.0,
+              "Simulated institute 6": 6.0,
+              "Simulated institute 7": 14.0,
+              "Simulated institute 8": 17.0,
+              "Simulated institute 9": 10.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9709433298801018,
+            "fractional_counts": {
+              "doctoral": 35.0,
+              "internship": 45.0,
+              "postdoctoral": 60.0,
+              "undergraduate": 41.0
+            }
+          }
+        }
+      },
+      "visited": 32,
+      "known": 32,
+      "edges": 63,
+      "days": [
+        {
+          "day": 0,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.9879777515953913,
+          "late_tau": 0.9333333333333332
+        },
+        {
+          "day": 1,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.9609368369282983,
+          "late_tau": 0.8523076923076923
+        },
+        {
+          "day": 2,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.9028845895955453,
+          "late_tau": 0.7670769230769232
+        },
+        {
+          "day": 3,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.8275455986830184,
+          "late_tau": 0.700836037063053
+        },
+        {
+          "day": 4,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.7990277015153584,
+          "late_tau": 0.6307524333567477
+        },
+        {
+          "day": 5,
+          "requests": 8,
+          "visits": 4,
+          "unique": 3,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.7546408742769473,
+          "late_tau": 0.5817961152424174
+        },
+        {
+          "day": 6,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.6899457016711683,
+          "late_tau": 0.5426434168547405
+        },
+        {
+          "day": 7,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.6820836239729514,
+          "late_tau": 0.4883790751692665
+        },
+        {
+          "day": 8,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.6513270189998687,
+          "late_tau": 0.45172750115844934
+        },
+        {
+          "day": 9,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.6056525635380079,
+          "late_tau": 0.40655475104260447
+        },
+        {
+          "day": 10,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.5823749443290036,
+          "late_tau": 0.365899275938344
+        },
+        {
+          "day": 11,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.5746141000897313,
+          "late_tau": 0.32930934834450964
+        },
+        {
+          "day": 12,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.5721123656796997,
+          "late_tau": 0.315429005830142
+        },
+        {
+          "day": 13,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.555371350219753,
+          "late_tau": 0.2838861052471278
+        },
+        {
+          "day": 14,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.5105519276880578,
+          "late_tau": 0.3086762450993854
+        },
+        {
+          "day": 15,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.47363757039311,
+          "late_tau": 0.2778086205894469
+        },
+        {
+          "day": 16,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.44176120474860253,
+          "late_tau": 0.30002590796180206
+        },
+        {
+          "day": 17,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.4334981398001784,
+          "late_tau": 0.27002331716562183
+        },
+        {
+          "day": 18,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.4191221393079028,
+          "late_tau": 0.24302098544905967
+        },
+        {
+          "day": 19,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.3918282004173372,
+          "late_tau": 0.2594748507070192
+        },
+        {
+          "day": 20,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.390277475564198,
+          "late_tau": 0.24431746801005325
+        },
+        {
+          "day": 21,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.3715786117882652,
+          "late_tau": 0.23380398624980164
+        },
+        {
+          "day": 22,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.3476071002868375,
+          "late_tau": 0.21385844827693073
+        },
+        {
+          "day": 23,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.33158645203245996,
+          "late_tau": 0.19647260344923767
+        },
+        {
+          "day": 24,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.3332865286768099,
+          "late_tau": 0.1808253431043139
+        },
+        {
+          "day": 25,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.3330088006429401,
+          "late_tau": 0.16686213015877444
+        },
+        {
+          "day": 26,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.32103738030860074,
+          "late_tau": 0.16485835180434397
+        },
+        {
+          "day": 27,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.34560742896291996,
+          "late_tau": 0.15303918329057623
+        },
+        {
+          "day": 28,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.3327693314412872,
+          "late_tau": 0.1428690810412004
+        },
+        {
+          "day": 29,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.3369171692948817,
+          "late_tau": 0.1339155062704137
+        },
+        {
+          "day": 30,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.3726089005081078,
+          "late_tau": 0.1262182100826658
+        },
+        {
+          "day": 31,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 6,
+          "scout": 0,
+          "early_tau": 0.3531940851003045,
+          "late_tau": 0.11959638907439922
+        },
+        {
+          "day": 32,
+          "requests": 8,
+          "visits": 4,
+          "unique": 3,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.3592414138065229,
+          "late_tau": 0.13169791455940272
+        },
+        {
+          "day": 33,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.3395600102119086,
+          "late_tau": 0.13751931008120702
+        },
+        {
+          "day": 34,
+          "requests": 8,
+          "visits": 8,
+          "unique": 0,
+          "late_visits": 7,
+          "scout": 0,
+          "early_tau": 0.30818388633671,
+          "late_tau": 0.12948416708210572
+        },
+        {
+          "day": 35,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.307628118413113,
+          "late_tau": 0.13986725882767356
+        },
+        {
+          "day": 36,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.3302733252911968,
+          "late_tau": 0.1326487269303488
+        },
+        {
+          "day": 37,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.33654661403230013,
+          "late_tau": 0.12671718757064726
+        },
+        {
+          "day": 38,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.34814701167351914,
+          "late_tau": 0.12148032946569179
+        },
+        {
+          "day": 39,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.3610701149820352,
+          "late_tau": 0.17249902798667743
+        },
+        {
+          "day": 40,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.34256558705105233,
+          "late_tau": 0.1627491251880097
+        },
+        {
+          "day": 41,
+          "requests": 8,
+          "visits": 7,
+          "unique": 0,
+          "late_visits": 6,
+          "scout": 0,
+          "early_tau": 0.31097569501261374,
+          "late_tau": 0.15397421266920874
+        },
+        {
+          "day": 42,
+          "requests": 8,
+          "visits": 4,
+          "unique": 3,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.3116929061513343,
+          "late_tau": 0.1576613726083335
+        },
+        {
+          "day": 43,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.31948708502618306,
+          "late_tau": 0.14877023534750014
+        },
+        {
+          "day": 44,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.3074104693996424,
+          "late_tau": 0.14122718818448837
+        },
+        {
+          "day": 45,
+          "requests": 8,
+          "visits": 6,
+          "unique": 0,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.27820013409499,
+          "late_tau": 0.1349618291681166
+        },
+        {
+          "day": 46,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.2827991051047302,
+          "late_tau": 0.14010287278107417
+        },
+        {
+          "day": 47,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.28880612517552195,
+          "late_tau": 0.1337713463581502
+        },
+        {
+          "day": 48,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.2814527139745619,
+          "late_tau": 0.12851921172233516
+        },
+        {
+          "day": 49,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.3033382157258228,
+          "late_tau": 0.12379229055010164
+        },
+        {
+          "day": 50,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.2736710608199072,
+          "late_tau": 0.15026684619758188
+        },
+        {
+          "day": 51,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.24723296011535836,
+          "late_tau": 0.16899891288492155
+        },
+        {
+          "day": 52,
+          "requests": 8,
+          "visits": 4,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.22384299743715586,
+          "late_tau": 0.18712508880782203
+        },
+        {
+          "day": 53,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.20302952891802198,
+          "late_tau": 0.22279253818761466
+        },
+        {
+          "day": 54,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.18472802674895733,
+          "late_tau": 0.22643199861956415
+        },
+        {
+          "day": 55,
+          "requests": 8,
+          "visits": 6,
+          "unique": 0,
+          "late_visits": 5,
+          "scout": 0,
+          "early_tau": 0.16895756037921858,
+          "late_tau": 0.20816379875760774
+        },
+        {
+          "day": 56,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.15606180434129674,
+          "late_tau": 0.21109365319421625
+        },
+        {
+          "day": 57,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.14445562390716704,
+          "late_tau": 0.2224814689106723
+        },
+        {
+          "day": 58,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.13438335006875668,
+          "late_tau": 0.256278290917689
+        },
+        {
+          "day": 59,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.1256480730492771,
+          "late_tau": 0.2681824231159557
+        },
+        {
+          "day": 60,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11856425951432097,
+          "late_tau": 0.25650070064558433
+        },
+        {
+          "day": 61,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11312205608061156,
+          "late_tau": 0.2503680840165628
+        },
+        {
+          "day": 62,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.10847651713921706,
+          "late_tau": 0.24163176293274088
+        },
+        {
+          "day": 63,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.10500102957275853,
+          "late_tau": 0.2336773099842792
+        },
+        {
+          "day": 64,
+          "requests": 8,
+          "visits": 6,
+          "unique": 0,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.10316759328214935,
+          "late_tau": 0.2134345789858513
+        },
+        {
+          "day": 65,
+          "requests": 8,
+          "visits": 4,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11929269440862987,
+          "late_tau": 0.21515636819010361
+        },
+        {
+          "day": 66,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.11548506429143561,
+          "late_tau": 0.22020619248833537
+        },
+        {
+          "day": 67,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.11313124030163667,
+          "late_tau": 0.22601270242997165
+        },
+        {
+          "day": 68,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11115144960480633,
+          "late_tau": 0.23300365024585507
+        },
+        {
+          "day": 69,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.10936963797765903,
+          "late_tau": 0.23007990319417282
+        },
+        {
+          "day": 70,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.10776600751322647,
+          "late_tau": 0.23930021977622665
+        },
+        {
+          "day": 71,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.16217756883928483,
+          "late_tau": 0.25502934783204756
+        },
+        {
+          "day": 72,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.15470981195535635,
+          "late_tau": 0.24567458770851208
+        },
+        {
+          "day": 73,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.14798883075982072,
+          "late_tau": 0.2557010824448057
+        },
+        {
+          "day": 74,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 1,
+          "scout": 0,
+          "early_tau": 0.14193994768383864,
+          "late_tau": 0.24821038456957872
+        },
+        {
+          "day": 75,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.1364959529154548,
+          "late_tau": 0.2793374304016312
+        },
+        {
+          "day": 76,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.1315963576239093,
+          "late_tau": 0.28481998600697084
+        },
+        {
+          "day": 77,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.1271867218615184,
+          "late_tau": 0.2719022506483587
+        },
+        {
+          "day": 78,
+          "requests": 8,
+          "visits": 5,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.13645164372621665,
+          "late_tau": 0.24783702558352283
+        },
+        {
+          "day": 79,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.14603725832605097,
+          "late_tau": 0.22654829144735658
+        },
+        {
+          "day": 80,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.13955853249344585,
+          "late_tau": 0.2386321146107585
+        },
+        {
+          "day": 81,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.13372767924410128,
+          "late_tau": 0.2378201177947788
+        },
+        {
+          "day": 82,
+          "requests": 8,
+          "visits": 4,
+          "unique": 4,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.12847991131969116,
+          "late_tau": 0.286352654478495
+        },
+        {
+          "day": 83,
+          "requests": 8,
+          "visits": 6,
+          "unique": 0,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.12375692018772204,
+          "late_tau": 0.2602173890306455
+        },
+        {
+          "day": 84,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11950622816894983,
+          "late_tau": 0.26220396782062666
+        },
+        {
+          "day": 85,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.133551992180539,
+          "late_tau": 0.25144232009709283
+        },
+        {
+          "day": 86,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.12769679296248512,
+          "late_tau": 0.26083518320811405
+        },
+        {
+          "day": 87,
+          "requests": 8,
+          "visits": 4,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.13607861424912343,
+          "late_tau": 0.2661200070260481
+        },
+        {
+          "day": 88,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.1293457528242111,
+          "late_tau": 0.2546450721400471
+        },
+        {
+          "day": 89,
+          "requests": 8,
+          "visits": 6,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.12355554775054306,
+          "late_tau": 0.2581148884955372
+        },
+        {
+          "day": 90,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11869999297548876,
+          "late_tau": 0.28687682765787975
+        },
+        {
+          "day": 91,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 4,
+          "scout": 0,
+          "early_tau": 0.11472500938185909,
+          "late_tau": 0.29758806147024514
+        },
+        {
+          "day": 92,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.11137750844367318,
+          "late_tau": 0.30394578070193334
+        },
+        {
+          "day": 93,
+          "requests": 8,
+          "visits": 5,
+          "unique": 2,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.1425623084022854,
+          "late_tau": 0.27417620263174003
+        },
+        {
+          "day": 94,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.13580607756205684,
+          "late_tau": 0.3008750410407815
+        },
+        {
+          "day": 95,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.12972546980585117,
+          "late_tau": 0.2880673619341137
+        },
+        {
+          "day": 96,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.12425292282526605,
+          "late_tau": 0.30225092609884036
+        },
+        {
+          "day": 97,
+          "requests": 8,
+          "visits": 5,
+          "unique": 3,
+          "late_visits": 3,
+          "scout": 0,
+          "early_tau": 0.13461659277516697,
+          "late_tau": 0.2999382057154727
+        },
+        {
+          "day": 98,
+          "requests": 8,
+          "visits": 7,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.12815329884552615,
+          "late_tau": 0.2884779244804556
+        },
+        {
+          "day": 99,
+          "requests": 8,
+          "visits": 6,
+          "unique": 1,
+          "late_visits": 2,
+          "scout": 0,
+          "early_tau": 0.12346296896097354,
+          "late_tau": 0.28219874373027654
+        }
+      ]
+    }
+  }
+}

@@ -31,3 +31,9 @@ On Windows PowerShell activate with .venv\Scripts\Activate.ps1. Open the local a
 | .github/workflows/ | Python checks and frontend build on pushes and pull requests |
 
 Read the [concept](docs/concept.md), [architecture](docs/architecture.md), [algorithm](docs/algorithm.md), [data model](docs/data_schema.md), [source policy](docs/source_policy.md), [evaluation protocol](docs/evaluation.md) and [review checklist](docs/roadmap.md). See [contribution guidance](CONTRIBUTING.md) and the [Apache 2.0 license](LICENSE).
+
+## Phase 2 review
+
+The [simulation report](docs/phase2.md) includes the replay command, source-selection equations, single-world results and coverage tradeoffs. The engine, synthetic world and recorded traces run independently of the public catalog. With the simulation extra installed, run:
+
+    python -m experiments.simulations.run

@@ -1,0 +1,914 @@
+{
+  "simulated": true,
+  "trial": {
+    "world": {
+      "countries": [
+        "India",
+        "Brazil",
+        "Kenya",
+        "Japan",
+        "Canada",
+        "Ghana",
+        "Chile"
+      ],
+      "disciplines": [
+        "history",
+        "physics",
+        "medicine",
+        "design",
+        "economics",
+        "biology"
+      ],
+      "categories": [
+        "undergraduate",
+        "doctoral",
+        "postdoctoral",
+        "internship"
+      ],
+      "sources_per_institution": 2,
+      "multilabel_interval": 3,
+      "extra_links": 1,
+      "early_fraction": 0.5,
+      "seed": 731,
+      "sources": 32,
+      "visible": 12,
+      "days": 100,
+      "shift": 50,
+      "hot_probability": 0.93,
+      "cold_probability": 0.1,
+      "fetch_failure": 0.06,
+      "verification_failure": 0.08,
+      "duplicate_probability": 0.18,
+      "expired_probability": 0.14,
+      "unknown_date_probability": 0.12,
+      "max_age": 24,
+      "confidence_min": 0.72
+    },
+    "tuning": {
+      "epsilon": 0.25,
+      "rho": 0.1,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "tau_min": 0.1,
+      "tau_max": 10.0,
+      "initial_tau": 1.0,
+      "window": 50,
+      "age_cap": 10,
+      "half_life": 30.0,
+      "unknown_freshness": 0.5,
+      "prior_success": 1.0,
+      "prior_failure": 1.0,
+      "revisit_interval": 1
+    },
+    "policy_seed": 481,
+    "requests_per_day": 8
+  },
+  "results": [
+    {
+      "parameter": "window",
+      "value": 25,
+      "unique": 203,
+      "requests": 800,
+      "yield_per_request": 0.25375,
+      "allocation": {
+        "before": {
+          "visits": 267,
+          "late_visits": 113,
+          "late_share": 0.4232209737827715,
+          "scouts": 77
+        },
+        "after": {
+          "visits": 272,
+          "late_visits": 157,
+          "late_share": 0.5772058823529411,
+          "scouts": 72
+        }
+      },
+      "diversity": {
+        "visits": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.7929384015789216,
+            "fractional_counts": {
+              "Brazil": 74.0,
+              "Canada": 64.0,
+              "Chile": 101.0,
+              "Ghana": 68.0,
+              "India": 82.0,
+              "Japan": 75.0,
+              "Kenya": 75.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.4672481052525064,
+            "fractional_counts": {
+              "biology": 92.0,
+              "design": 39.5,
+              "economics": 111.5,
+              "history": 48.5,
+              "medicine": 114.0,
+              "physics": 133.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.965565840425983,
+            "fractional_counts": {
+              "Simulated institute 0": 23.0,
+              "Simulated institute 1": 25.0,
+              "Simulated institute 10": 40.0,
+              "Simulated institute 11": 31.0,
+              "Simulated institute 12": 29.0,
+              "Simulated institute 13": 44.0,
+              "Simulated institute 14": 31.0,
+              "Simulated institute 15": 26.0,
+              "Simulated institute 2": 34.0,
+              "Simulated institute 3": 33.0,
+              "Simulated institute 4": 37.0,
+              "Simulated institute 5": 43.0,
+              "Simulated institute 6": 42.0,
+              "Simulated institute 7": 47.0,
+              "Simulated institute 8": 25.0,
+              "Simulated institute 9": 29.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.991688379862317,
+            "fractional_counts": {
+              "doctoral": 136.0,
+              "internship": 120.0,
+              "postdoctoral": 158.0,
+              "undergraduate": 125.0
+            }
+          }
+        },
+        "discoveries": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.7340481459364185,
+            "fractional_counts": {
+              "Brazil": 25.0,
+              "Canada": 19.0,
+              "Chile": 48.0,
+              "Ghana": 20.0,
+              "India": 37.0,
+              "Japan": 29.0,
+              "Kenya": 25.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.4605210358792355,
+            "fractional_counts": {
+              "biology": 36.0,
+              "design": 14.5,
+              "economics": 42.5,
+              "history": 17.5,
+              "medicine": 51.0,
+              "physics": 41.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.887419760803006,
+            "fractional_counts": {
+              "Simulated institute 0": 7.0,
+              "Simulated institute 1": 9.0,
+              "Simulated institute 10": 16.0,
+              "Simulated institute 11": 9.0,
+              "Simulated institute 12": 8.0,
+              "Simulated institute 13": 19.0,
+              "Simulated institute 14": 15.0,
+              "Simulated institute 15": 7.0,
+              "Simulated institute 2": 12.0,
+              "Simulated institute 3": 11.0,
+              "Simulated institute 4": 12.0,
+              "Simulated institute 5": 21.0,
+              "Simulated institute 6": 16.0,
+              "Simulated institute 7": 24.0,
+              "Simulated institute 8": 7.0,
+              "Simulated institute 9": 10.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9728515281743262,
+            "fractional_counts": {
+              "doctoral": 47.0,
+              "internship": 42.0,
+              "postdoctoral": 68.0,
+              "undergraduate": 46.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "parameter": "window",
+      "value": 100,
+      "unique": 186,
+      "requests": 800,
+      "yield_per_request": 0.2325,
+      "allocation": {
+        "before": {
+          "visits": 264,
+          "late_visits": 110,
+          "late_share": 0.4166666666666667,
+          "scouts": 76
+        },
+        "after": {
+          "visits": 281,
+          "late_visits": 152,
+          "late_share": 0.5409252669039146,
+          "scouts": 76
+        }
+      },
+      "diversity": {
+        "visits": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.793307257632401,
+            "fractional_counts": {
+              "Brazil": 90.0,
+              "Canada": 68.0,
+              "Chile": 67.0,
+              "Ghana": 68.0,
+              "India": 72.0,
+              "Japan": 85.0,
+              "Kenya": 95.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.4750205592743812,
+            "fractional_counts": {
+              "biology": 99.0,
+              "design": 44.0,
+              "economics": 122.0,
+              "history": 57.5,
+              "medicine": 78.0,
+              "physics": 144.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.9910214085939684,
+            "fractional_counts": {
+              "Simulated institute 0": 27.0,
+              "Simulated institute 1": 30.0,
+              "Simulated institute 10": 40.0,
+              "Simulated institute 11": 36.0,
+              "Simulated institute 12": 35.0,
+              "Simulated institute 13": 28.0,
+              "Simulated institute 14": 34.0,
+              "Simulated institute 15": 34.0,
+              "Simulated institute 2": 34.0,
+              "Simulated institute 3": 38.0,
+              "Simulated institute 4": 33.0,
+              "Simulated institute 5": 38.0,
+              "Simulated institute 6": 39.0,
+              "Simulated institute 7": 35.0,
+              "Simulated institute 8": 35.0,
+              "Simulated institute 9": 29.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9956839494412129,
+            "fractional_counts": {
+              "doctoral": 129.0,
+              "internship": 145.0,
+              "postdoctoral": 123.0,
+              "undergraduate": 148.0
+            }
+          }
+        },
+        "discoveries": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.768928312425888,
+            "fractional_counts": {
+              "Brazil": 31.0,
+              "Canada": 22.0,
+              "Chile": 27.0,
+              "Ghana": 18.0,
+              "India": 22.0,
+              "Japan": 28.0,
+              "Kenya": 38.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.4562057305358422,
+            "fractional_counts": {
+              "biology": 37.0,
+              "design": 13.0,
+              "economics": 44.0,
+              "history": 21.0,
+              "medicine": 23.0,
+              "physics": 48.0
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.953691779330315,
+            "fractional_counts": {
+              "Simulated institute 0": 10.0,
+              "Simulated institute 1": 11.0,
+              "Simulated institute 10": 15.0,
+              "Simulated institute 11": 14.0,
+              "Simulated institute 12": 11.0,
+              "Simulated institute 13": 6.0,
+              "Simulated institute 14": 14.0,
+              "Simulated institute 15": 9.0,
+              "Simulated institute 2": 11.0,
+              "Simulated institute 3": 14.0,
+              "Simulated institute 4": 8.0,
+              "Simulated institute 5": 15.0,
+              "Simulated institute 6": 16.0,
+              "Simulated institute 7": 9.0,
+              "Simulated institute 8": 14.0,
+              "Simulated institute 9": 9.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9802095757357623,
+            "fractional_counts": {
+              "doctoral": 41.0,
+              "internship": 49.0,
+              "postdoctoral": 38.0,
+              "undergraduate": 58.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "parameter": "age_cap",
+      "value": 5,
+      "unique": 213,
+      "requests": 800,
+      "yield_per_request": 0.26625,
+      "allocation": {
+        "before": {
+          "visits": 265,
+          "late_visits": 111,
+          "late_share": 0.4188679245283019,
+          "scouts": 74
+        },
+        "after": {
+          "visits": 263,
+          "late_visits": 163,
+          "late_share": 0.6197718631178707,
+          "scouts": 66
+        }
+      },
+      "diversity": {
+        "visits": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.7900896024161437,
+            "fractional_counts": {
+              "Brazil": 85.0,
+              "Canada": 74.0,
+              "Chile": 91.0,
+              "Ghana": 53.0,
+              "India": 71.0,
+              "Japan": 72.0,
+              "Kenya": 82.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.461329905009533,
+            "fractional_counts": {
+              "biology": 80.0,
+              "design": 36.0,
+              "economics": 119.0,
+              "history": 56.0,
+              "medicine": 97.0,
+              "physics": 140.0
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.9851289208042227,
+            "fractional_counts": {
+              "Simulated institute 0": 27.0,
+              "Simulated institute 1": 28.0,
+              "Simulated institute 10": 36.0,
+              "Simulated institute 11": 34.0,
+              "Simulated institute 12": 37.0,
+              "Simulated institute 13": 35.0,
+              "Simulated institute 14": 30.0,
+              "Simulated institute 15": 28.0,
+              "Simulated institute 2": 23.0,
+              "Simulated institute 3": 33.0,
+              "Simulated institute 4": 31.0,
+              "Simulated institute 5": 41.0,
+              "Simulated institute 6": 37.0,
+              "Simulated institute 7": 39.0,
+              "Simulated institute 8": 35.0,
+              "Simulated institute 9": 34.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9912003478783404,
+            "fractional_counts": {
+              "doctoral": 114.0,
+              "internship": 122.0,
+              "postdoctoral": 150.0,
+              "undergraduate": 142.0
+            }
+          }
+        },
+        "discoveries": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.7471703802919425,
+            "fractional_counts": {
+              "Brazil": 39.0,
+              "Canada": 28.0,
+              "Chile": 43.0,
+              "Ghana": 15.0,
+              "India": 32.0,
+              "Japan": 25.0,
+              "Kenya": 31.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.453112175754386,
+            "fractional_counts": {
+              "biology": 30.0,
+              "design": 13.5,
+              "economics": 45.5,
+              "history": 23.5,
+              "medicine": 43.0,
+              "physics": 57.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.923767361707947,
+            "fractional_counts": {
+              "Simulated institute 0": 14.0,
+              "Simulated institute 1": 7.0,
+              "Simulated institute 10": 17.0,
+              "Simulated institute 11": 16.0,
+              "Simulated institute 12": 16.0,
+              "Simulated institute 13": 13.0,
+              "Simulated institute 14": 10.0,
+              "Simulated institute 15": 10.0,
+              "Simulated institute 2": 4.0,
+              "Simulated institute 3": 12.0,
+              "Simulated institute 4": 12.0,
+              "Simulated institute 5": 18.0,
+              "Simulated institute 6": 16.0,
+              "Simulated institute 7": 21.0,
+              "Simulated institute 8": 14.0,
+              "Simulated institute 9": 13.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.98388688622709,
+            "fractional_counts": {
+              "doctoral": 44.0,
+              "internship": 47.0,
+              "postdoctoral": 63.0,
+              "undergraduate": 59.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "parameter": "age_cap",
+      "value": 20,
+      "unique": 194,
+      "requests": 800,
+      "yield_per_request": 0.2425,
+      "allocation": {
+        "before": {
+          "visits": 273,
+          "late_visits": 124,
+          "late_share": 0.4542124542124542,
+          "scouts": 78
+        },
+        "after": {
+          "visits": 266,
+          "late_visits": 173,
+          "late_share": 0.650375939849624,
+          "scouts": 70
+        }
+      },
+      "diversity": {
+        "visits": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.794110140130572,
+            "fractional_counts": {
+              "Brazil": 77.0,
+              "Canada": 68.0,
+              "Chile": 71.0,
+              "Ghana": 64.0,
+              "India": 80.0,
+              "Japan": 80.0,
+              "Kenya": 99.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.4856738818408557,
+            "fractional_counts": {
+              "biology": 79.0,
+              "design": 43.5,
+              "economics": 122.5,
+              "history": 59.5,
+              "medicine": 99.0,
+              "physics": 135.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.9807387590617727,
+            "fractional_counts": {
+              "Simulated institute 0": 31.0,
+              "Simulated institute 1": 36.0,
+              "Simulated institute 10": 29.0,
+              "Simulated institute 11": 29.0,
+              "Simulated institute 12": 39.0,
+              "Simulated institute 13": 44.0,
+              "Simulated institute 14": 27.0,
+              "Simulated institute 15": 37.0,
+              "Simulated institute 2": 29.0,
+              "Simulated institute 3": 28.0,
+              "Simulated institute 4": 41.0,
+              "Simulated institute 5": 30.0,
+              "Simulated institute 6": 32.0,
+              "Simulated institute 7": 36.0,
+              "Simulated institute 8": 43.0,
+              "Simulated institute 9": 28.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9849347050233714,
+            "fractional_counts": {
+              "doctoral": 108.0,
+              "internship": 134.0,
+              "postdoctoral": 134.0,
+              "undergraduate": 163.0
+            }
+          }
+        },
+        "discoveries": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.755560558648297,
+            "fractional_counts": {
+              "Brazil": 31.0,
+              "Canada": 17.0,
+              "Chile": 23.0,
+              "Ghana": 21.0,
+              "India": 28.0,
+              "Japan": 34.0,
+              "Kenya": 40.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.502129709225159,
+            "fractional_counts": {
+              "biology": 28.0,
+              "design": 17.0,
+              "economics": 45.0,
+              "history": 22.0,
+              "medicine": 38.0,
+              "physics": 44.0
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.9261199313849686,
+            "fractional_counts": {
+              "Simulated institute 0": 12.0,
+              "Simulated institute 1": 15.0,
+              "Simulated institute 10": 5.0,
+              "Simulated institute 11": 9.0,
+              "Simulated institute 12": 12.0,
+              "Simulated institute 13": 17.0,
+              "Simulated institute 14": 10.0,
+              "Simulated institute 15": 14.0,
+              "Simulated institute 2": 8.0,
+              "Simulated institute 3": 9.0,
+              "Simulated institute 4": 21.0,
+              "Simulated institute 5": 13.0,
+              "Simulated institute 6": 10.0,
+              "Simulated institute 7": 14.0,
+              "Simulated institute 8": 16.0,
+              "Simulated institute 9": 9.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.962483787434867,
+            "fractional_counts": {
+              "doctoral": 32.0,
+              "internship": 52.0,
+              "postdoctoral": 48.0,
+              "undergraduate": 62.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "parameter": "half_life",
+      "value": 15,
+      "unique": 191,
+      "requests": 800,
+      "yield_per_request": 0.23875,
+      "allocation": {
+        "before": {
+          "visits": 275,
+          "late_visits": 129,
+          "late_share": 0.4690909090909091,
+          "scouts": 80
+        },
+        "after": {
+          "visits": 276,
+          "late_visits": 154,
+          "late_share": 0.5579710144927537,
+          "scouts": 74
+        }
+      },
+      "diversity": {
+        "visits": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.8032024872284182,
+            "fractional_counts": {
+              "Brazil": 84.0,
+              "Canada": 70.0,
+              "Chile": 84.0,
+              "Ghana": 73.0,
+              "India": 73.0,
+              "Japan": 82.0,
+              "Kenya": 85.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.4693470378546967,
+            "fractional_counts": {
+              "biology": 96.0,
+              "design": 42.0,
+              "economics": 130.0,
+              "history": 54.0,
+              "medicine": 89.0,
+              "physics": 140.0
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.983321445174852,
+            "fractional_counts": {
+              "Simulated institute 0": 30.0,
+              "Simulated institute 1": 27.0,
+              "Simulated institute 10": 33.0,
+              "Simulated institute 11": 34.0,
+              "Simulated institute 12": 31.0,
+              "Simulated institute 13": 49.0,
+              "Simulated institute 14": 36.0,
+              "Simulated institute 15": 31.0,
+              "Simulated institute 2": 31.0,
+              "Simulated institute 3": 35.0,
+              "Simulated institute 4": 34.0,
+              "Simulated institute 5": 41.0,
+              "Simulated institute 6": 36.0,
+              "Simulated institute 7": 30.0,
+              "Simulated institute 8": 42.0,
+              "Simulated institute 9": 31.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.997104821659976,
+            "fractional_counts": {
+              "doctoral": 139.0,
+              "internship": 127.0,
+              "postdoctoral": 151.0,
+              "undergraduate": 134.0
+            }
+          }
+        },
+        "discoveries": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.760438384202182,
+            "fractional_counts": {
+              "Brazil": 38.0,
+              "Canada": 21.0,
+              "Chile": 37.0,
+              "Ghana": 19.0,
+              "India": 22.0,
+              "Japan": 26.0,
+              "Kenya": 28.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.4646697250031973,
+            "fractional_counts": {
+              "biology": 38.0,
+              "design": 16.5,
+              "economics": 51.5,
+              "history": 17.0,
+              "medicine": 27.0,
+              "physics": 41.0
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.910480596002009,
+            "fractional_counts": {
+              "Simulated institute 0": 11.0,
+              "Simulated institute 1": 7.0,
+              "Simulated institute 10": 11.0,
+              "Simulated institute 11": 14.0,
+              "Simulated institute 12": 7.0,
+              "Simulated institute 13": 19.0,
+              "Simulated institute 14": 17.0,
+              "Simulated institute 15": 5.0,
+              "Simulated institute 2": 7.0,
+              "Simulated institute 3": 13.0,
+              "Simulated institute 4": 13.0,
+              "Simulated institute 5": 18.0,
+              "Simulated institute 6": 12.0,
+              "Simulated institute 7": 10.0,
+              "Simulated institute 8": 17.0,
+              "Simulated institute 9": 10.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9855022639552962,
+            "fractional_counts": {
+              "doctoral": 54.0,
+              "internship": 41.0,
+              "postdoctoral": 55.0,
+              "undergraduate": 41.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "parameter": "half_life",
+      "value": 60,
+      "unique": 193,
+      "requests": 800,
+      "yield_per_request": 0.24125,
+      "allocation": {
+        "before": {
+          "visits": 273,
+          "late_visits": 125,
+          "late_share": 0.45787545787545786,
+          "scouts": 77
+        },
+        "after": {
+          "visits": 275,
+          "late_visits": 161,
+          "late_share": 0.5854545454545454,
+          "scouts": 71
+        }
+      },
+      "diversity": {
+        "visits": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.8012822351846496,
+            "fractional_counts": {
+              "Brazil": 78.0,
+              "Canada": 77.0,
+              "Chile": 75.0,
+              "Ghana": 64.0,
+              "India": 82.0,
+              "Japan": 85.0,
+              "Kenya": 87.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.44222641079834,
+            "fractional_counts": {
+              "biology": 84.0,
+              "design": 32.0,
+              "economics": 125.0,
+              "history": 55.5,
+              "medicine": 107.0,
+              "physics": 144.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.9858233302699344,
+            "fractional_counts": {
+              "Simulated institute 0": 26.0,
+              "Simulated institute 1": 29.0,
+              "Simulated institute 10": 35.0,
+              "Simulated institute 11": 36.0,
+              "Simulated institute 12": 30.0,
+              "Simulated institute 13": 34.0,
+              "Simulated institute 14": 33.0,
+              "Simulated institute 15": 44.0,
+              "Simulated institute 2": 33.0,
+              "Simulated institute 3": 31.0,
+              "Simulated institute 4": 29.0,
+              "Simulated institute 5": 37.0,
+              "Simulated institute 6": 33.0,
+              "Simulated institute 7": 44.0,
+              "Simulated institute 8": 38.0,
+              "Simulated institute 9": 36.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9809479455379877,
+            "fractional_counts": {
+              "doctoral": 120.0,
+              "internship": 117.0,
+              "postdoctoral": 174.0,
+              "undergraduate": 137.0
+            }
+          }
+        },
+        "discoveries": {
+          "country": {
+            "richness": 7,
+            "entropy_bits": 2.795046265438405,
+            "fractional_counts": {
+              "Brazil": 29.0,
+              "Canada": 29.0,
+              "Chile": 26.0,
+              "Ghana": 20.0,
+              "India": 32.0,
+              "Japan": 28.0,
+              "Kenya": 29.0
+            }
+          },
+          "discipline": {
+            "richness": 6,
+            "entropy_bits": 2.419838528700547,
+            "fractional_counts": {
+              "biology": 29.0,
+              "design": 9.0,
+              "economics": 46.0,
+              "history": 19.5,
+              "medicine": 41.0,
+              "physics": 48.5
+            }
+          },
+          "institution": {
+            "richness": 16,
+            "entropy_bits": 3.944891493633613,
+            "fractional_counts": {
+              "Simulated institute 0": 9.0,
+              "Simulated institute 1": 10.0,
+              "Simulated institute 10": 10.0,
+              "Simulated institute 11": 15.0,
+              "Simulated institute 12": 11.0,
+              "Simulated institute 13": 9.0,
+              "Simulated institute 14": 11.0,
+              "Simulated institute 15": 14.0,
+              "Simulated institute 2": 12.0,
+              "Simulated institute 3": 8.0,
+              "Simulated institute 4": 8.0,
+              "Simulated institute 5": 16.0,
+              "Simulated institute 6": 14.0,
+              "Simulated institute 7": 22.0,
+              "Simulated institute 8": 12.0,
+              "Simulated institute 9": 12.0
+            }
+          },
+          "category": {
+            "richness": 4,
+            "entropy_bits": 1.9453045334034675,
+            "fractional_counts": {
+              "doctoral": 41.0,
+              "internship": 35.0,
+              "postdoctoral": 71.0,
+              "undergraduate": 46.0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-name: Foundation checks
+name: ResearchSwarm checks
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -10,9 +10,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install -e '.[test]'
+      - run: python -m pip install -e '.[test,simulation]'
       - run: python -m engine.validate
       - run: python -m pytest -q
+      - name: Replay the recorded Phase 2 experiment
+        run: |
+          python -m experiments.simulations.run --output "$RUNNER_TEMP/replay"
+          cmp experiments/results/phase2/metrics.json "$RUNNER_TEMP/replay/metrics.json"
+          for policy in adaptive fixed random; do
+            cmp <(gzip -dc "experiments/results/phase2/$policy.json.gz") <(gzip -dc "$RUNNER_TEMP/replay/$policy.json.gz")
+          done
+          git diff --exit-code -- data/
   frontend:
     runs-on: ubuntu-latest
     defaults:
