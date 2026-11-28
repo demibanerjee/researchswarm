@@ -1023,6 +1023,326 @@
         "attempts": 0
       },
       "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "creol",
+      "operator": "CREOL, UCF",
+      "url": "https://creol.ucf.edu/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United States"
+        ],
+        "institution": [
+          "CREOL, UCF"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
+    },
+    {
+      "id": "optica",
+      "operator": "Optica",
+      "url": "https://www.optica.org/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United States"
+        ],
+        "institution": [
+          "Optica"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
+    },
+    {
+      "id": "spie",
+      "operator": "SPIE",
+      "url": "https://spie.org/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United States"
+        ],
+        "institution": [
+          "SPIE"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
+    },
+    {
+      "id": "mpq",
+      "operator": "Max Planck Institute of Quantum Optics",
+      "url": "https://www.mpq.mpg.de/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Germany"
+        ],
+        "institution": [
+          "Max Planck Institute of Quantum Optics"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
+    },
+    {
+      "id": "mpl",
+      "operator": "Max Planck Institute for the Science of Light",
+      "url": "https://mpl.mpg.de/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Germany"
+        ],
+        "institution": [
+          "Max Planck Institute for the Science of Light"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
+    },
+    {
+      "id": "iqc",
+      "operator": "Institute for Quantum Computing",
+      "url": "https://uwaterloo.ca/institute-for-quantum-computing/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Canada"
+        ],
+        "institution": [
+          "Institute for Quantum Computing"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
+    },
+    {
+      "id": "cqt",
+      "operator": "Centre for Quantum Technologies",
+      "url": "https://www.quantumlah.org/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Singapore"
+        ],
+        "institution": [
+          "Centre for Quantum Technologies"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
+    },
+    {
+      "id": "qutech",
+      "operator": "QuTech",
+      "url": "https://qutech.nl/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Netherlands"
+        ],
+        "institution": [
+          "QuTech"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
+    },
+    {
+      "id": "icfo",
+      "operator": "ICFO",
+      "url": "https://www.icfo.eu/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Spain"
+        ],
+        "institution": [
+          "ICFO"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
+    },
+    {
+      "id": "jqi",
+      "operator": "Joint Quantum Institute",
+      "url": "https://jqi.umd.edu/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United States"
+        ],
+        "institution": [
+          "Joint Quantum Institute"
+        ],
+        "discipline": [
+          "optics",
+          "quantum science"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed optics/quantum seed; endpoint and permission review pending"
     }
   ]
 }
