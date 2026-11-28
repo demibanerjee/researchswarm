@@ -1,0 +1,7 @@
+# Social scouting checkpoint — 2026-11-28
+
+Social discovery is now prioritized before broad academic expansion. The planner creates 60 platform/topic/role query arms for LinkedIn, Instagram and X. It uses the existing scout/forager selection function, bounded query budgets, canonical post URLs and the pending verification queue. No scraping, login automation, credentials, paid requests or direct platform requests are implemented.
+
+Provider admission requires reviewed permission and durable URL storage rights. Google Custom Search JSON API is closed to new customers (https://developers.google.com/custom-search/v1/overview). Brave offers monthly credits but its terms must be reviewed for persistent search-result storage (https://api-dashboard.search.brave.com/terms-of-service). No provider is approved in this checkpoint. The test provider is synthetic only. No live social candidates, social verification or positive social rewards are claimed.
+
+Next: identify a free authorized provider with storage rights, implement credential handling and provider-specific rate limits, connect social post provenance to independent official verification and credit the originating query only for unique verified opportunities. Maintain persistent graph and checkpoint across actual runs; this initial planner has no integrated persistence or live verification feedback. The website remains pinned to the tested design revision.
