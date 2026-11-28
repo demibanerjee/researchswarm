@@ -1,2 +1,33 @@
-# researchswarm
-Swarm-inspired discovery and verification of academic research opportunities.
+# ResearchSwarm
+
+An independent open-source project exploring how collective search can improve access to academic research opportunities worldwide. Founder: Debasmita Banerjee, CREOL, University of Central Florida.
+
+## Foundation checkpoint
+The repository contains a validated opportunity model, configurable experimental parameters, a static development preview and automated checks. The catalog starts empty. No live acquisitions or performance measurements have been recorded.
+
+## Run locally
+Use Python 3.12 and Node 22.12 or later in the Node 22 series. From the repository root:
+
+    python -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -e '.[test]'
+    python -m engine.validate
+    python -m pytest -q
+    cd frontend
+    npm ci
+    npm run build
+    npm run dev
+
+On Windows PowerShell activate with .venv\Scripts\Activate.ps1. Open the local address printed by Vite under /researchswarm/. Run npm run preview after a build to serve the production bundle.
+
+## Project map
+| Path | Responsibility |
+|---|---|
+| engine/ | Python contracts, defaults and validation, with directories reserved for future agent and ingestion code |
+| frontend/ | React, TypeScript, Vite and Tailwind development shell |
+| data/ | Versioned, empty initial catalog, registry, shared state and metrics |
+| experiments/ | Reserved baselines, simulations and results |
+| tests/ | Contract and configuration regression tests |
+| .github/workflows/ | Python checks and frontend build on pushes and pull requests |
+
+Read the [concept](docs/concept.md), [architecture](docs/architecture.md), [algorithm](docs/algorithm.md), [data model](docs/data_schema.md), [source policy](docs/source_policy.md), [evaluation protocol](docs/evaluation.md) and [review checklist](docs/roadmap.md). See [contribution guidance](CONTRIBUTING.md) and the [Apache 2.0 license](LICENSE).
