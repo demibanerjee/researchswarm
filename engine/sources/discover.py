@@ -12,8 +12,9 @@ from engine.sources.admission import admitted, submit
 from engine.sources.adapters import extract
 from engine.sources.transport import Budget, fetch
 
-def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch):
-    budget = Budget(limit)
+def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch, budget=None, finalize=True):
+    budget = Budget(limit) if budget is None else budget
+    start_spent = budget.spent
     day = state.setdefault("day", 0)
     nodes = state.setdefault("nodes", {})
     recent = state.setdefault("recent", [])
@@ -25,7 +26,7 @@ def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch):
             if n["last"] is None or day - n["last"] >= tuning.revisit_interval:
                 eligible.append(key)
     rng = Random("live:" + str(day))
-    while eligible and budget.spent < limit:
+    while eligible and budget.spent < min(budget.limit, start_spent + limit):
         s, branch, probability = choose("adaptive", eligible, nodes, day, recent, tuning, rng)
         event = {"source":s,"branch":branch,"probability":probability,"eligible":eligible[:],"candidates":[],"reward":0}
         eligible.remove(s)
@@ -46,10 +47,10 @@ def pilot(registry, state, queue, tuning: Tuning, limit=5, loader=fetch):
             event["error_type"] = type(exc).__name__
         event["cost"] = budget.spent - before
         events.append(event)
-    if events:
+    if events and finalize:
         for n in nodes.values():
             n["tau"] = max(tuning.tau_min, min(tuning.tau_max, (1-tuning.rho)*n["tau"]))
         state["day"] = day+1
     state["recent"] = recent[-tuning.window:]
-    return {"day":day,"spent":budget.spent,"events":events}
+    return {"day":day,"spent":budget.spent-start_spent,"events":events}
 
