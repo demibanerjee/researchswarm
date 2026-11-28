@@ -16,8 +16,10 @@ from engine.sources.transport import Budget, fetch
 from engine.storage.checkpoint import save, load
 from engine.verification.lifecycle import process
 
-def initial(tuning):
-    return {"version":1,"tuning":tuning.model_dump(),"swarm":{},
+def initial(tuning, classification="test"):
+    if classification not in {"test","live"}:
+        raise ValueError("Unknown snapshot classification")
+    return {"version":1,"classification":classification,"tuning":tuning.model_dump(),"swarm":{},
             "queue":empty_queue(),"records":{},"history":[],"edges":[]}
 
 def iteration(snapshot, registry, tuning, limit=5, now=None, loader=fetch):
@@ -76,9 +78,11 @@ def iteration(snapshot, registry, tuning, limit=5, now=None, loader=fetch):
     new["history"].append(row)
     return new
 
-def run(path: Path, registry, tuning: Tuning, limit=5, now=None, loader=fetch):
+def run(path: Path, registry, tuning: Tuning, limit=5, now=None, loader=fetch, classification="test"):
     path.parent.mkdir(parents=True,exist_ok=True)
-    previous = load(path) if path.exists() else initial(tuning)
+    previous = load(path) if path.exists() else initial(tuning, classification)
+    if previous.get("classification") != classification:
+        raise ValueError("Snapshot classification mismatch")
     result = iteration(previous,registry,tuning,limit,now,loader)
     save(path,result)
     return result

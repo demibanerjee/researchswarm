@@ -36,7 +36,7 @@ def main():
     report["preflight_requests"]=budget.spent
     if report["robots"]=="allowed":
         tuning=Tuning(epsilon=.25,rho=.1,alpha=1,beta=1,tau_min=.1,tau_max=10)
-        state=run(out/"checkpoint.json.gz",{"open-models-pilot":source},tuning,2)
+        state=run(out/"checkpoint.json.gz",{"open-models-pilot":source},tuning,2,classification="live")
         report["pilot_requests"]=state["history"][-1]["spent"]
         report["candidates"]=len(state["queue"]["items"])
         report["history"]=state["history"]

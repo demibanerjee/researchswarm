@@ -3,7 +3,7 @@
 An independent open-source project exploring how collective search can improve access to academic research opportunities worldwide. Founder: Debasmita Banerjee, CREOL, University of Central Florida.
 
 ## Foundation checkpoint
-The repository contains a validated opportunity model, configurable experimental parameters, a static development preview and automated checks. The catalog starts empty. No live acquisitions or performance measurements have been recorded.
+The repository contains a validated opportunity model, configurable experimental parameters, a static development preview and automated checks. The catalog starts empty. On the Phase 3 development branch, a bounded external RSS pilot acquired 15 candidate links in two requests including policy preflight; none is verified open. See [Phase 3 report](docs/phase3.md). The public catalog remains empty.
 
 ## Run locally
 Use Python 3.12 and Node 22.12 or later in the Node 22 series. From the repository root:
@@ -23,9 +23,9 @@ On Windows PowerShell activate with .venv\Scripts\Activate.ps1. Open the local a
 ## Project map
 | Path | Responsibility |
 |---|---|
-| engine/ | Python contracts, defaults and validation, with directories reserved for future agent and ingestion code |
+| engine/ | Python contracts, adaptive agents, acquisition and verification pilots, and validation |
 | frontend/ | React, TypeScript, Vite and Tailwind development shell |
-| data/ | Versioned, empty initial catalog, registry, shared state and metrics |
+| data/ | Versioned public catalog, candidate source registry, shared state and metrics |
 | experiments/ | Reserved baselines, simulations and results |
 | tests/ | Contract and configuration regression tests |
 | .github/workflows/ | Python checks and frontend build on pushes and pull requests |

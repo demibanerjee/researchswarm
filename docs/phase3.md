@@ -11,7 +11,7 @@ Source admission and a persistent, deduplicated URL review queue are implemented
 LinkedIn, X and Instagram: automated discovery unsupported; no authorized integration configured. Public links may be submitted to the local review queue, not automatically scraped.
 
 ## Live results
-No live acquisition engine run has occurred. No live opportunity or performance data have been written. The 194/176/181 comparison remains simulation-only. Do not count candidate registry entries as discovered sources or opportunities.
+The initial external pilot has now run; see measured results below. No verified live opportunities have been published. The 194/176/181 comparison remains simulation-only. Do not count candidate registry entries as discovered sources or opportunities.
 
 ## Remaining
 - Verify source terms, robots policy, exact URLs and rate limits.
@@ -47,3 +47,9 @@ Initial CI: 58 passed, 1 failed (46146976918); frontend and network smoke passed
 
 ## Phase 3E bounded external pilot
 Open Models explicitly permits reuse of accepted postings and advertises its RSS feed at https://open-models.org/jobs/index.html. Its listed jobs may be old. A temporary pilot-only source configuration authorizes a robots preflight and at most one feed acquisition; if robots cannot be read or disallows the feed, acquisition is skipped. No detail URLs are approved, so candidates remain pending and no positive reinforcement or public catalog writes are allowed. The workflow runs feedback tests before making network requests, prints actual metrics and uploads the isolated report/checkpoint. Workflow success alone is not evidence that acquisition succeeded; inspect report.json. Production registry stays unchanged. This is a small first real-source attempt, not the requested 50 verified opportunities or completed Phase 3E. Full source review, genuine verification, multiple productive sources and security audit remain deferred.
+
+## Measured Phase 3E pilot results — 2026-11-28
+Hosted run 46149197583 succeeded. Logs show 1 robots request, 1 feed request, robots allowed, 15 distinct candidate IDs, no verification requests, no verified open records, 0 reward and tau 1.0 to 0.9. One eligible source selected by forager with conditional probability 1.0. Artifact: https://github.com/demibanerjee/researchswarm/actions/runs/46149197583/artifacts/15265160443 . These are measured external acquisition results, not real verified vacancies or comparative performance. All three workflows at cffa570 passed. Phase 3D correction validated.
+
+## Phase 3F — preliminary integration
+Add explicitly classified test/live snapshots and a fail-closed export helper. The helper requires approved official detail evidence, explicit publication permission, canonical open records, a future deadline, verification within 24 hours, and matching queue/history provenance. It is not a cryptographic attestation of authenticity; operator review is mandatory. Synthetic snapshots default to test. Existing unclassified checkpoints are not automatically migrated. No automatic public catalog writes, no main merge. Test coverage currently checks synthetic rejection and empty live export; positive and adversarial export cases require follow-up. Phase 3 remains incomplete: 15 external candidates, zero verified open records, no production-approved sources, no comprehensive audit or multiple-source real adaptive experiment. Do not initiate formal Phase 4.

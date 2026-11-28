@@ -14,3 +14,10 @@
 The [simulation report](phase2.md) gives the recorded single-world results, limitations and replay commands. The primary endpoint is unique verified open calls per total request. Each source retains its discipline labels and fractional coverage credit. Report all four coverage dimensions alongside yield.
 
 Open questions for review include acceptable coverage floors, confidence calibration, handling rolling deadlines and which sources permit live acquisition. Phase 4 will evaluate uncertainty across independent worlds.
+
+## Phase 3 incremental checkpoint
+- [x] Initial admission, acquisition, verification and feedback tests passed.
+- [x] External RSS acquisition pilot: 15 pending candidates, zero verified open.
+- [ ] Preliminary publication integration and CI review.
+- [ ] Real vacancy verification, production source approval, multi-source experiment and full Work audit.
+Phase 3 remains open; see [report](phase3.md).
