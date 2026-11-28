@@ -1,1 +1,1028 @@
-{"schema_version":1,"sources":[]}
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "euraxess",
+      "operator": "European Commission",
+      "url": "https://euraxess.ec.europa.eu/jobs/search",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Europe"
+        ],
+        "institution": [
+          "European Commission"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "cern",
+      "operator": "CERN",
+      "url": "https://jobs.cern/jobs/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Switzerland"
+        ],
+        "institution": [
+          "CERN"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "cnrs",
+      "operator": "CNRS",
+      "url": "https://emploi.cnrs.fr/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "France"
+        ],
+        "institution": [
+          "CNRS"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "inria",
+      "operator": "Inria",
+      "url": "https://jobs.inria.fr/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "France"
+        ],
+        "institution": [
+          "Inria"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "open-models",
+      "operator": "Open Models",
+      "url": "https://open-models.org/jobs/index.xml",
+      "permission": "pending",
+      "permission_reference": "https://open-models.org/jobs/index.html",
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": "rss",
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "unknown"
+        ],
+        "institution": [
+          "Open Models"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "academicpositions",
+      "operator": "Academic Positions",
+      "url": "https://academicpositions.com/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "unknown"
+        ],
+        "institution": [
+          "Academic Positions"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "findapostdoc",
+      "operator": "FindAPostDoc",
+      "url": "https://www.findapostdoc.com/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "unknown"
+        ],
+        "institution": [
+          "FindAPostDoc"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "jobs-ac-uk",
+      "operator": "jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United Kingdom"
+        ],
+        "institution": [
+          "jobs.ac.uk"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "sciencecareers",
+      "operator": "AAAS",
+      "url": "https://jobs.sciencecareers.org/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "unknown"
+        ],
+        "institution": [
+          "AAAS"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "nsf-reu",
+      "operator": "National Science Foundation",
+      "url": "https://www.nsf.gov/funding/initiatives/reu",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United States"
+        ],
+        "institution": [
+          "National Science Foundation"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "ucf",
+      "operator": "University of Central Florida",
+      "url": "https://jobs.ucf.edu/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United States"
+        ],
+        "institution": [
+          "University of Central Florida"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "mit",
+      "operator": "MIT",
+      "url": "https://careers.mit.edu/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United States"
+        ],
+        "institution": [
+          "MIT"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "stanford",
+      "operator": "Stanford University",
+      "url": "https://careersearch.stanford.edu/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United States"
+        ],
+        "institution": [
+          "Stanford University"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "harvard",
+      "operator": "Harvard University",
+      "url": "https://hr.harvard.edu/jobs",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United States"
+        ],
+        "institution": [
+          "Harvard University"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "toronto",
+      "operator": "University of Toronto",
+      "url": "https://jobs.utoronto.ca/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Canada"
+        ],
+        "institution": [
+          "University of Toronto"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "ubc",
+      "operator": "University of British Columbia",
+      "url": "https://hr.ubc.ca/careers",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Canada"
+        ],
+        "institution": [
+          "University of British Columbia"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "oxford",
+      "operator": "University of Oxford",
+      "url": "https://www.jobs.ox.ac.uk/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United Kingdom"
+        ],
+        "institution": [
+          "University of Oxford"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "cambridge",
+      "operator": "University of Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "United Kingdom"
+        ],
+        "institution": [
+          "University of Cambridge"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "eth",
+      "operator": "ETH Zurich",
+      "url": "https://jobs.ethz.ch/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Switzerland"
+        ],
+        "institution": [
+          "ETH Zurich"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "epfl",
+      "operator": "EPFL",
+      "url": "https://www.epfl.ch/about/working/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Switzerland"
+        ],
+        "institution": [
+          "EPFL"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "mpg",
+      "operator": "Max Planck Society",
+      "url": "https://www.mpg.de/jobboard",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Germany"
+        ],
+        "institution": [
+          "Max Planck Society"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "a-star",
+      "operator": "A*STAR",
+      "url": "https://www.a-star.edu.sg/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Singapore"
+        ],
+        "institution": [
+          "A*STAR"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "nus",
+      "operator": "National University of Singapore",
+      "url": "https://careers.nus.edu.sg/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Singapore"
+        ],
+        "institution": [
+          "National University of Singapore"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "iitb",
+      "operator": "IIT Bombay",
+      "url": "https://www.iitb.ac.in/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "India"
+        ],
+        "institution": [
+          "IIT Bombay"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "iisc",
+      "operator": "Indian Institute of Science",
+      "url": "https://iisc.ac.in/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "India"
+        ],
+        "institution": [
+          "Indian Institute of Science"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "riken",
+      "operator": "RIKEN",
+      "url": "https://www.riken.jp/en/careers/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Japan"
+        ],
+        "institution": [
+          "RIKEN"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "oist",
+      "operator": "OIST",
+      "url": "https://www.oist.jp/careers",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Japan"
+        ],
+        "institution": [
+          "OIST"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "anu",
+      "operator": "Australian National University",
+      "url": "https://jobs.anu.edu.au/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Australia"
+        ],
+        "institution": [
+          "Australian National University"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "uct",
+      "operator": "University of Cape Town",
+      "url": "https://www.uct.ac.za/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "South Africa"
+        ],
+        "institution": [
+          "University of Cape Town"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "usp",
+      "operator": "Universidade de São Paulo",
+      "url": "https://www.usp.br/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "Brazil"
+        ],
+        "institution": [
+          "Universidade de São Paulo"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "linkedin",
+      "operator": "LinkedIn",
+      "url": "https://www.linkedin.com/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "unknown"
+        ],
+        "institution": [
+          "LinkedIn"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "x",
+      "operator": "X",
+      "url": "https://x.com/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "unknown"
+        ],
+        "institution": [
+          "X"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    },
+    {
+      "id": "instagram",
+      "operator": "Instagram",
+      "url": "https://www.instagram.com/",
+      "permission": "pending",
+      "permission_reference": null,
+      "reviewed_on": null,
+      "approved_urls": [],
+      "adapter": null,
+      "rate_limit": null,
+      "labels": {
+        "country": [
+          "unknown"
+        ],
+        "institution": [
+          "Instagram"
+        ],
+        "discipline": [
+          "unknown"
+        ],
+        "category": [
+          "unknown"
+        ]
+      },
+      "last_successful_visit": null,
+      "reliability": {
+        "success": 0,
+        "attempts": 0
+      },
+      "provenance": "manually proposed seed; endpoint and policy review incomplete"
+    }
+  ]
+}
