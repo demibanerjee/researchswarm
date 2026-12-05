@@ -1,34 +1,84 @@
 name: ResearchSwarm preview Pages
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '23 13 * * *'
+  push:
+    branches: [main]
+    paths: [.github/workflows/pages.yml]
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pages: read
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: b9895e99bd01c585fa716bae250f58066a35ee9a
+          ref: main
+          path: persistence
+      - uses: actions/checkout@v4
+        with:
+          ref: 4b8b15b4b85e396bcd35c1899750ee8c36d96eea
+          path: app
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm ci
-        working-directory: frontend
-      - run: npm run build
-        working-directory: frontend
+      - name: Restore previous discovery snapshot
+        run: |
+          mkdir -p app/state
+          if test -f persistence/state/social.json.gz; then
+            cp persistence/state/social.json.gz app/state/
+            cp persistence/data/social_leads.json app/data/
+          fi
+      - name: Test discovery adapter
+        working-directory: app
+        run: |
+          python -m pip install -e '.[test]'
+          python -m pytest -q tests/test_social.py tests/test_tavily.py
+      - name: Discover public social links
+        working-directory: app
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: python -m experiments.social_daily
+      - name: Build website
+        working-directory: app/frontend
+        run: |
+          npm ci
+          npm run build
+      - name: Preserve discovery state on main
+        run: |
+          mkdir -p persistence/state persistence/data
+          cp app/state/social.json.gz persistence/state/
+          cp app/data/social_leads.json persistence/data/
+          cd persistence
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f state/social.json.gz data/social_leads.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily social discovery snapshot"
+            git push origin HEAD:main
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: frontend/dist
+          path: app/frontend/dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
