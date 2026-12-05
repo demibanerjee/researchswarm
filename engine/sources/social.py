@@ -56,9 +56,11 @@ def scout(state,queue,tuning,provider,search,limit=3,now=None,platform=None):
         try:
             from itertools import islice
             for raw in islice(search(spec["query"]),50):
-                url=post_url(spec["platform"],raw)
+                url=post_url(spec["platform"],raw.get("url") if isinstance(raw,dict) else raw)
                 if url:
                     item=submit(queue,url,key,"automatic",now=now)
+                    if isinstance(raw,dict):
+                        queue["items"][item]["assessment"]={k:v for k,v in raw.items() if k in ("assessment","category","topics","deadline")}
                     event["candidate_ids"].append(item)
             event["candidate_ids"]=sorted(set(event["candidate_ids"]))
             event["outcome"]="acquired"
