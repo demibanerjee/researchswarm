@@ -25,7 +25,7 @@ jobs:
           path: persistence
       - uses: actions/checkout@v4
         with:
-          ref: 4b8b15b4b85e396bcd35c1899750ee8c36d96eea
+          ref: 1421b41d2df7254a8539eaadf4ef49e33c283f63
           path: app
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -45,7 +45,7 @@ jobs:
         working-directory: app
         run: |
           python -m pip install -e '.[test]'
-          python -m pytest -q tests/test_social.py tests/test_tavily.py
+          python -m pytest -q tests/test_social.py tests/test_tavily.py tests/test_social_extract.py
       - name: Discover public social links
         working-directory: app
         env:
