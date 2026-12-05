@@ -1,0 +1,615 @@
+{
+  "updated_at": "2026-12-05T16:12:48.612236+00:00",
+  "attempts": 12,
+  "successful": 12,
+  "platforms": {
+    "linkedin": 4,
+    "instagram": 4,
+    "x": 4
+  },
+  "leads": [
+    {
+      "id": "31a767f8-a116-504a-82ed-f488f0c3f83a",
+      "url": "https://linkedin.com/posts/lucia-caspani-6923b724_phd-quantumoptics-photonics-activity-7477479823280533504-sIEA",
+      "platform": "linkedin",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "49951835-31b5-5ba7-a4d3-dfb7bfbdcf08",
+      "url": "https://linkedin.com/posts/rachel-grange-10aa561_phd-student-in-nonlinear-optics-for-analog-activity-7178329577587417090-zA09",
+      "platform": "linkedin",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "fe341b58-b391-53aa-bc83-5e28cad6730a",
+      "url": "https://linkedin.com/posts/kirill-koshelev-a535a4194_hiring-phd-theory-activity-7308374483336142851-c8eN",
+      "platform": "linkedin",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "a5d2efe2-d107-59f5-af61-45c66b3ad31f",
+      "url": "https://linkedin.com/posts/oleg-pronin-35b332211_a-phd-position-with-a-focus-on-ultrafast-activity-7408565633245855744-X_gj",
+      "platform": "linkedin",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "85cb3364-1ea7-51ec-ba64-9974b352ac24",
+      "url": "https://linkedin.com/posts/mohibukhan_phd-position-in-integrated-nonlinear-optics-activity-7263854534689472512-qfb9",
+      "platform": "linkedin",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "b3171e5d-531f-58dd-bc57-f9419889e208",
+      "url": "https://linkedin.com/posts/phdscanner_brillouinmicroscopy-photonics-nonlinearoptics-activity-7510956602363932672-JfxQ",
+      "platform": "linkedin",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "3629a0da-5f18-55ef-8deb-dd794765d1c7",
+      "url": "https://linkedin.com/posts/tintu-kuriakose-ph-d-5ab46412b_phd-nonlinear-plasmonics-activity-7450166518530588673-Tz4U",
+      "platform": "linkedin",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "9ac90201-5593-5f5d-99df-f45709fcacda",
+      "url": "https://linkedin.com/posts/phdscanner_phd-position-amplitude-phase-control-in-activity-7504438776425992192-kF-4",
+      "platform": "linkedin",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "529f7ded-5484-5c8f-9ea1-83a021e73cee",
+      "url": "https://linkedin.com/posts/weimingyao_integratedphotonics-pics-photonicintegratedcircuits-activity-7383843292716777473-PJYt",
+      "platform": "linkedin",
+      "topic": "integrated photonics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "4b431422-90fd-5927-893f-dd6c6cd6a095",
+      "url": "https://linkedin.com/posts/mkues_phd-opportunities-in-photonics-quantum-activity-7384491521175257088-3K6O",
+      "platform": "linkedin",
+      "topic": "integrated photonics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "620e4237-ba49-5317-b764-1a1a534dcb6b",
+      "url": "https://linkedin.com/posts/arnan-mitchell_looking-for-a-phd-position-in-integrated-activity-7151019983261569026-kUhc",
+      "platform": "linkedin",
+      "topic": "integrated photonics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "ff06c20e-e684-58ee-bfa6-1fa095f37d30",
+      "url": "https://linkedin.com/posts/carlos-errando-herranz_phd-positions-on-quantum-photonics-with-color-activity-7415102700880674816-4x68",
+      "platform": "linkedin",
+      "topic": "integrated photonics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "1491a035-256c-5e1d-ab77-dce4ad2d52f1",
+      "url": "https://linkedin.com/posts/martijnheck_phd-in-photonic-integrated-circuits-for-quantum-activity-7275181213747707904-a9Hv",
+      "platform": "linkedin",
+      "topic": "integrated photonics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "1d65da7a-7c22-57fe-b690-d40e03750583",
+      "url": "https://linkedin.com/posts/james-bullock-3a046158_integration-of-nonlinear-2d-materials-with-activity-7415267360527441920-jK7a",
+      "platform": "linkedin",
+      "topic": "integrated photonics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "181e8619-7c4e-58f4-b64c-2a273742c1c3",
+      "url": "https://linkedin.com/posts/alexey-tikan_job-alert-fully-funded-phd-position-in-integrated-activity-7429535329499533312-Z6Fa",
+      "platform": "linkedin",
+      "topic": "integrated photonics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "d10dcff3-0672-5bda-b852-f35f92ce098c",
+      "url": "https://linkedin.com/posts/lighttech-bordeaux_photonics-phdposition-materialsscience-activity-7467961766141153280-0PBR",
+      "platform": "linkedin",
+      "topic": "integrated photonics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "ed892287-ac59-5cdf-be5a-1bccfb4af799",
+      "url": "https://instagram.com/p/DgXSPqghlFF",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "c8d6380d-53c9-557c-96ca-4293542e7632",
+      "url": "https://instagram.com/p/DeG7cH2IPiF",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "e373e819-5228-535d-8a3d-3191d23be4cf",
+      "url": "https://instagram.com/reel/DV6I5PuCE6x",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "5c5fa20c-d2d8-5c6e-a3bc-a90c55b04479",
+      "url": "https://instagram.com/p/DfChBNoFIU8",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "c2438d60-5233-5676-b702-6f8dcda9ff64",
+      "url": "https://instagram.com/p/DZWr3iZkUX9",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "ab798df7-47c3-573f-a414-8a0e432cb619",
+      "url": "https://instagram.com/p/Da5eAeKzVDE",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "eca58463-e1e9-5f17-bb5f-61bab20c2039",
+      "url": "https://instagram.com/p/Db-2oB2DMZx",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "2e71af92-ab88-59c2-9ecd-226927ae2cb9",
+      "url": "https://instagram.com/p/DeeBUtglZjP",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "b8224ce6-9c94-5537-8631-fae818a5c7ea",
+      "url": "https://instagram.com/reel/DbasaL3hPie",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "413e22fb-1208-52b8-b587-b44c4e3832c3",
+      "url": "https://instagram.com/p/DgNbjeUlrCT",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "9847be3b-9554-5753-b7c0-6ae546707676",
+      "url": "https://instagram.com/p/De_6GqOMuzT",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "9a5cae07-4af5-5833-9609-498c25d7b791",
+      "url": "https://instagram.com/p/DgEtx3CtenJ",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "64ccb6b3-e1a2-5ac0-a049-cc9f272db55e",
+      "url": "https://instagram.com/p/DgEnBdKI3MD",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "c3174e29-0f6c-5e72-beba-ff6e28f1cde7",
+      "url": "https://instagram.com/p/DdYbvSqRZlb",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "50d6e3b8-e27b-5c41-8d82-6bbc12636066",
+      "url": "https://instagram.com/p/DfEIKN0z6P9",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "180e3887-bef2-5f2d-86d6-30432befc2d8",
+      "url": "https://instagram.com/p/DfPp6NzB49h",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "67ba451d-3c10-5a0c-ab61-79480f423e5b",
+      "url": "https://instagram.com/p/DSCeAPEEx9I",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "0317f3b7-f68f-5d50-80ec-10889f78bb49",
+      "url": "https://instagram.com/p/DY4FdVfzZxf",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "be278ec4-a9b0-5ad9-bfd2-b9046a2f010b",
+      "url": "https://instagram.com/p/Df67XxRmox8",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "0f677e07-b154-57b2-af78-c8f47f0bdd68",
+      "url": "https://instagram.com/p/DbIPtIvjmnG",
+      "platform": "instagram",
+      "topic": "ultrafast optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "daa8b14d-aa2e-52b6-9f35-06f57ffa329e",
+      "url": "https://instagram.com/p/DWCVBTHjjn7",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "973e354d-53e2-5256-bc9a-3339e41a4cb3",
+      "url": "https://instagram.com/p/DdPMIoOEWkY",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "197934a5-3c1d-5a8f-92ef-ccf9141c9d81",
+      "url": "https://instagram.com/p/DcVeF16kqSF",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "6d62ee9f-b85e-50b8-bbef-5f1b02817879",
+      "url": "https://instagram.com/p/DgZtwFAE4yX",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "cccff04e-0206-50af-b6e8-c18b3b24321b",
+      "url": "https://instagram.com/p/DTfknbSgk2T",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "ad9573c2-2c7d-5cd2-ad58-6ec8f7358c24",
+      "url": "https://instagram.com/p/DVSld5qjT0N",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "77323eba-f557-5d12-94c5-4b9db21e662c",
+      "url": "https://instagram.com/p/DZHu_pQAN6E",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "0fd4d2e6-7220-5ee6-86b7-678239264d54",
+      "url": "https://instagram.com/reel/DbeMzUatZAN",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "72f13f2f-2d85-5dab-a125-634e8be1dd80",
+      "url": "https://instagram.com/p/DcnsGFwNUgQ",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "f3a07aca-4542-53cf-8eba-0a486e9586ae",
+      "url": "https://instagram.com/p/DDwUnUsCsdw",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "d5920171-b616-5340-8fda-9f99cfe96228",
+      "url": "https://instagram.com/p/DLXJ5d5u_Ko",
+      "platform": "instagram",
+      "topic": "quantum optics",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "372e300c-6540-5ebd-9382-9d2c2f938093",
+      "url": "https://instagram.com/p/DeeSSWbse2U",
+      "platform": "instagram",
+      "topic": "quantum optics",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "a6d6d3b2-bd3d-5843-a1bd-3f74559fe3b5",
+      "url": "https://instagram.com/p/DXW1f45luZz",
+      "platform": "instagram",
+      "topic": "quantum optics",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "571605f2-9a19-548f-b6e1-706af9e3514b",
+      "url": "https://instagram.com/reel/DUlJVKXgU1i",
+      "platform": "instagram",
+      "topic": "quantum optics",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "aa556e56-6144-5219-9093-8eda516f4926",
+      "url": "https://x.com/adusood/status/1901846576412176565",
+      "platform": "x",
+      "topic": "ultrafast optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "6e08ef52-5baf-562b-afb4-10e89dce51ac",
+      "url": "https://x.com/Madalina_Furis/status/1504545761454923783",
+      "platform": "x",
+      "topic": "ultrafast optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "c363d88f-d0de-5d14-b9db-23938011308c",
+      "url": "https://x.com/agrawalaka/status/1672458011212926977",
+      "platform": "x",
+      "topic": "ultrafast optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "79ba5465-01b7-5baa-9a3e-ef8fc309fb11",
+      "url": "https://x.com/PhysicsToday/status/1919787997374918883",
+      "platform": "x",
+      "topic": "quantum optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "73a58583-6cd1-58e9-93e3-73dafccfecaf",
+      "url": "https://x.com/quantiki/status/1905685961226273136",
+      "platform": "x",
+      "topic": "quantum optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "36528744-e0c2-51cf-b868-09cbf3350cc1",
+      "url": "https://x.com/GovCIOMedia/status/2118057849477533745",
+      "platform": "x",
+      "topic": "quantum optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "7726801e-d5ce-5c0f-84f4-89cdf76a354b",
+      "url": "https://x.com/researchersjob/status/1819014971973337304",
+      "platform": "x",
+      "topic": "ultrafast optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "36a12a15-422b-5de1-97ea-fb1bbe27544f",
+      "url": "https://x.com/Grad_School_Hub/status/2112453673351561685",
+      "platform": "x",
+      "topic": "ultrafast optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "1b4d10f6-3562-5bfb-9493-3bf191feb4fd",
+      "url": "https://x.com/GGoery/status/1775049491734770173",
+      "platform": "x",
+      "topic": "ultrafast optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "9eac32d9-9c6b-578e-9ecc-894b8d54021c",
+      "url": "https://x.com/orctweets/status/1622904509709053955",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "f1ea043d-8994-5a0b-848f-a862c68d0b4b",
+      "url": "https://x.com/UrbanSenica/status/1841219151106621526",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "143e02ca-4400-5545-9d33-6474f7a1e4d6",
+      "url": "https://x.com/mengjieyu03/status/1430632495628931092",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "9435c3a2-c996-5c74-a9d3-8f560641dc8f",
+      "url": "https://x.com/PhdScanner/status/2074449582998913443",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "f215bbba-492a-5f08-867a-5b875c71fe63",
+      "url": "https://x.com/thepostdoctoral/status/2084681704061444279",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "a7f32da6-9a96-599b-9798-412ea9bff212",
+      "url": "https://x.com/ICFOnians/status/1623260467891257346",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "8e3aaed3-49d6-5e56-81e8-f9e1a4ac602a",
+      "url": "https://x.com/thuerauf_j/status/1852349676525080950",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    },
+    {
+      "id": "bf247f37-082e-5de8-9640-3958f987c902",
+      "url": "https://x.com/jenseisert/status/2128126086957453531",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-05T16:12:48.612236+00:00"
+    }
+  ]
+}
