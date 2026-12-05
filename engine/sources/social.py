@@ -39,14 +39,14 @@ def post_url(platform,url):
         return urlunsplit(("https",host,path,"",""))
     except ValueError:return None
 
-def scout(state,queue,tuning,provider,search,limit=3,now=None):
+def scout(state,queue,tuning,provider,search,limit=3,now=None,platform=None):
     if not all(provider.get(k) for k in ("id","permission_reference","reviewed_on")) or provider.get("permission")!="approved" or provider.get("durable_url_storage") is not True:
         raise PermissionError("Search provider and durable URL storage require review")
     budget=Budget(limit)
     day=state.setdefault("day",0);nodes=state.setdefault("nodes",{});recent=state.setdefault("recent",[])
     specs=plans()
     for key,spec in specs.items():nodes.setdefault(key,node(spec["labels"],tuning))
-    eligible=[k for k in specs if nodes[k]["last"] is None or day-nodes[k]["last"]>=tuning.revisit_interval]
+    eligible=[k for k in specs if (platform is None or specs[k]["platform"]==platform) and (nodes[k]["last"] is None or day-nodes[k]["last"]>=tuning.revisit_interval)]
     events=[];rng=Random(f"social:{day}")
     while eligible and budget.spent<budget.limit:
         key,branch,probability=choose("adaptive",eligible,nodes,day,recent,tuning,rng)
