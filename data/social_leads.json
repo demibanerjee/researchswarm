@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:30:28.035069+00:00",
+  "updated_at": "2026-12-28T23:26:05.174452+00:00",
   "attempts": 12,
   "successful": 12,
   "platforms": {
@@ -8,6 +8,506 @@
     "x": 4
   },
   "leads": [
+    {
+      "id": "77323eba-f557-5d12-94c5-4b9db21e662c",
+      "url": "https://instagram.com/p/DZHu_pQAN6E",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "9435c3a2-c996-5c74-a9d3-8f560641dc8f",
+      "url": "https://x.com/PhdScanner/status/2074449582998913443",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "integrated photonics",
+        "nonlinear optics",
+        "ultrafast optics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "a7f32da6-9a96-599b-9798-412ea9bff212",
+      "url": "https://x.com/ICFOnians/status/1623260467891257346",
+      "platform": "x",
+      "topic": "nonlinear optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "postdoc",
+      "topics": [
+        "quantum optics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "9f4a6fe0-e9d3-5c90-8944-db8ffef58ca6",
+      "url": "https://linkedin.com/posts/phdscanner_phd-position-on-terahertz-driven-ultrafast-activity-7391409123285958656-QPIk",
+      "platform": "linkedin",
+      "topic": "ultrafast optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-06T21:22:26.196286+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "nonlinear optics",
+        "ultrafast optics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "b0fa1a0b-4b65-5be5-88bf-41764028a069",
+      "url": "https://instagram.com/reel/Deh4_gqTlUY",
+      "platform": "instagram",
+      "topic": "quantum optics",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-06T21:22:26.196286+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum optics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "ff864459-cb14-5eff-95e8-ce7de908b9e3",
+      "url": "https://instagram.com/p/Cv9RMqkNlVo",
+      "platform": "instagram",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-06T21:22:26.196286+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "nonlinear optics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "33449819-2d09-54d8-9579-00d62e88cc50",
+      "url": "https://instagram.com/p/DgKcfw9F9c4",
+      "platform": "instagram",
+      "topic": "quantum optics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-08T03:02:20.323344+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum computing"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "bfdfcc43-690f-591c-a41d-f5840758973a",
+      "url": "https://instagram.com/p/DU5t4AdiZh3",
+      "platform": "instagram",
+      "topic": "integrated photonics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-08T03:02:20.323344+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "integrated photonics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "aadf9c0c-1325-5b2a-9c38-8af3cc7a0255",
+      "url": "https://instagram.com/p/DU5t4dTjzvn",
+      "platform": "instagram",
+      "topic": "integrated photonics",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-08T03:02:20.323344+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "integrated photonics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "24ef5425-d745-5fbd-8e0a-a3cf4dfaf3af",
+      "url": "https://x.com/PhdScanner/status/2066732481861353719",
+      "platform": "x",
+      "topic": "quantum optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-09T00:10:37.645906+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "ef00e763-858b-5f8d-965b-5a9792ceefcb",
+      "url": "https://x.com/ObengCosmos/status/2088566381629583551",
+      "platform": "x",
+      "topic": "integrated photonics",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-10T04:18:09.092142+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "integrated photonics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "7a8218af-b206-5174-815c-a5294cd1eb20",
+      "url": "https://linkedin.com/posts/markus-heinrich-a2341718b_phd-position-in-quantum-information-theory-activity-7350528512656629767-SzS0",
+      "platform": "linkedin",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-11T06:40:57.901651+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information",
+        "quantum computing"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "ce3aa294-1a40-5bd5-a744-a10ba717b5af",
+      "url": "https://instagram.com/p/Dgh3m36m27V",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-12T06:37:52.830316+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [],
+      "deadline": null
+    },
+    {
+      "id": "1700185d-a3af-599c-aa87-f37d50d16a4e",
+      "url": "https://linkedin.com/posts/othmane-bouhali-769b445b_research-assistant-position-in-quantum-computing-activity-7497858221324386304-ac7t",
+      "platform": "linkedin",
+      "topic": "quantum information",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-16T21:50:08.128658+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "research assistantship",
+      "topics": [
+        "quantum computing"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "d1a349ea-58b8-5e8d-990b-905303f3e999",
+      "url": "https://linkedin.com/posts/jdbancal_quantera-todiqt-activity-7514342614901620736-iQPX",
+      "platform": "linkedin",
+      "topic": "quantum information",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-17T18:29:59.804210+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information",
+        "quantum computing"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "a3d42ed5-0048-5325-a0b1-856b41c82927",
+      "url": "https://linkedin.com/posts/remote-job-hub-united-states-of-america_quantuminformation-quantumphysics-physicsjobs-activity-7509537503436034048-CVvG",
+      "platform": "linkedin",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum optics",
+        "quantum information",
+        "imaging and sensing"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "ccd01523-c943-5df8-96fd-d7c6fe41df76",
+      "url": "https://linkedin.com/posts/mplavala_phd-position-in-quantum-information-and-machine-activity-7317791030303477761-pwRe",
+      "platform": "linkedin",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "106c29da-9549-56ed-8788-d81de612fa5d",
+      "url": "https://linkedin.com/posts/wacqt_openposition-wacqt-activity-7440484376997482496-Enfk",
+      "platform": "linkedin",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "17ac5d27-b618-5080-99c4-f1fce4869fdd",
+      "url": "https://linkedin.com/posts/department-of-physics-lund-university_phd-quantumphysics-quantuminformation-activity-7439609692299108353-efEU",
+      "platform": "linkedin",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "da434369-766e-5227-b31c-16bf3c789318",
+      "url": "https://linkedin.com/posts/sphere-ultrafast-photonics_phdopportunity-ultrafastoptics-attosecondscience-activity-7308208688471633925-z4Sh",
+      "platform": "linkedin",
+      "topic": "ultrafast optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "ultrafast optics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "229c4273-04be-50fc-bb13-25a882597dd5",
+      "url": "https://instagram.com/p/DcEDaADoiUx",
+      "platform": "instagram",
+      "topic": "integrated photonics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "integrated photonics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "30eb8e39-2a87-5e8b-9cfe-b000d55c018d",
+      "url": "https://instagram.com/p/DgPyrUAouhm",
+      "platform": "instagram",
+      "topic": "nonlinear optics",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [],
+      "deadline": null
+    },
+    {
+      "id": "f8790ee0-7e10-5c12-8ab9-d065c400a1ba",
+      "url": "https://instagram.com/p/DgJVQ2JuhXX",
+      "platform": "instagram",
+      "topic": "nonlinear optics",
+      "role_hint": "research internship",
+      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "summer internship or REU",
+      "topics": [],
+      "deadline": null
+    },
+    {
+      "id": "27f65a1f-3790-5af8-83d0-56ed305e3005",
+      "url": "https://x.com/BristolQE/status/1942913180138647597",
+      "platform": "x",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-20T17:50:36.279106+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "192ef901-93f3-510a-82cd-957416f1d6c9",
+      "url": "https://linkedin.com/posts/abbe-school-of-photonics_researchopportunity-phdpositions-nonlinearoptics-activity-7097121357338951680-6c78",
+      "platform": "linkedin",
+      "topic": "nonlinear optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-21T21:43:32.645687+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "nonlinear optics"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "dff50207-91e8-565d-ac45-0231bc72d22e",
+      "url": "https://instagram.com/p/Dd6bBjeEvnl",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "postdoctoral position",
+      "discovered_at": "2026-12-21T21:43:32.645687+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "postdoc",
+      "topics": [
+        "quantum optics",
+        "imaging and sensing"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "77c0d574-65bd-5cc7-871f-4f214c529d22",
+      "url": "https://instagram.com/p/C_2IaRWsrYT",
+      "platform": "instagram",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-23T19:38:26.807478+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum optics",
+        "quantum information"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "a526b150-25a1-5dfe-a301-fe9c04230e30",
+      "url": "https://instagram.com/p/Dgm8JmjGPeo",
+      "platform": "instagram",
+      "topic": "quantum optics",
+      "role_hint": "research assistant",
+      "discovered_at": "2026-12-24T19:34:53.489681+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum optics",
+        "quantum information"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "67d4e176-d107-54c3-9075-344ea86e29e1",
+      "url": "https://x.com/PhdScanner/status/1941851289719349636",
+      "platform": "x",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-24T19:34:53.489681+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum computing"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "4479539d-ceac-51b4-86e6-a46ed0098fb0",
+      "url": "https://instagram.com/p/DgKEvp6B2cS",
+      "platform": "instagram",
+      "topic": "quantum optics",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-25T19:22:28.269707+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [],
+      "deadline": null
+    },
+    {
+      "id": "2cea96de-5cc3-5e7d-87fa-0e67cc5ea778",
+      "url": "https://x.com/KikeSolanoPhys/status/1732843589007179888",
+      "platform": "x",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-26T18:12:16.443356+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information",
+        "quantum computing"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "5b06586a-e7e7-565d-9f4d-538e61438d1b",
+      "url": "https://linkedin.com/posts/quantum-information-science-and-technologies-cdt_how-to-apply-activity-7528482384745283584-pqOB",
+      "platform": "linkedin",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-28T23:26:05.174452+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information"
+      ],
+      "deadline": null
+    },
+    {
+      "id": "778320ef-ebe3-5e78-9286-34d93f8c5338",
+      "url": "https://linkedin.com/posts/bilzkaist_open-rank-faculty-position-in-quantum-information-activity-7428853218786455553-bp2t",
+      "platform": "linkedin",
+      "topic": "quantum information",
+      "role_hint": "PhD position",
+      "discovered_at": "2026-12-28T23:26:05.174452+00:00",
+      "last_seen": "2026-12-28T23:26:05.174452+00:00",
+      "assessment": "possible_opportunity",
+      "category": "doctoral studentship",
+      "topics": [
+        "quantum information",
+        "quantum computing",
+        "imaging and sensing"
+      ],
+      "deadline": null
+    },
     {
       "id": "aa556e56-6144-5219-9093-8eda516f4926",
       "url": "https://x.com/adusood/status/1901846576412176565",
@@ -52,52 +552,6 @@
       "deadline": null
     },
     {
-      "id": "9435c3a2-c996-5c74-a9d3-8f560641dc8f",
-      "url": "https://x.com/PhdScanner/status/2074449582998913443",
-      "platform": "x",
-      "topic": "nonlinear optics",
-      "role_hint": "postdoctoral position",
-      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
-      "last_seen": "2026-12-27T18:30:28.035069+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "integrated photonics",
-        "nonlinear optics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "a7f32da6-9a96-599b-9798-412ea9bff212",
-      "url": "https://x.com/ICFOnians/status/1623260467891257346",
-      "platform": "x",
-      "topic": "nonlinear optics",
-      "role_hint": "postdoctoral position",
-      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
-      "last_seen": "2026-12-27T18:30:28.035069+00:00",
-      "assessment": "possible_opportunity",
-      "category": "postdoc",
-      "topics": [
-        "quantum optics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "b0fa1a0b-4b65-5be5-88bf-41764028a069",
-      "url": "https://instagram.com/reel/Deh4_gqTlUY",
-      "platform": "instagram",
-      "topic": "quantum optics",
-      "role_hint": "research internship",
-      "discovered_at": "2026-12-06T21:22:26.196286+00:00",
-      "last_seen": "2026-12-27T18:30:28.035069+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum optics"
-      ],
-      "deadline": null
-    },
-    {
       "id": "cd5d7369-8604-5434-852f-1308114abefd",
       "url": "https://instagram.com/p/Dapm-ZgCIXx",
       "platform": "instagram",
@@ -138,21 +592,6 @@
       "category": "postdoc",
       "topics": [
         "quantum information"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "ef00e763-858b-5f8d-965b-5a9792ceefcb",
-      "url": "https://x.com/ObengCosmos/status/2088566381629583551",
-      "platform": "x",
-      "topic": "integrated photonics",
-      "role_hint": "research internship",
-      "discovered_at": "2026-12-10T04:18:09.092142+00:00",
-      "last_seen": "2026-12-27T18:30:28.035069+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "integrated photonics"
       ],
       "deadline": null
     },
@@ -334,22 +773,6 @@
       "deadline": null
     },
     {
-      "id": "d1a349ea-58b8-5e8d-990b-905303f3e999",
-      "url": "https://linkedin.com/posts/jdbancal_quantera-todiqt-activity-7514342614901620736-iQPX",
-      "platform": "linkedin",
-      "topic": "quantum information",
-      "role_hint": "postdoctoral position",
-      "discovered_at": "2026-12-17T18:29:59.804210+00:00",
-      "last_seen": "2026-12-27T18:30:28.035069+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum information",
-        "quantum computing"
-      ],
-      "deadline": null
-    },
-    {
       "id": "68582b08-f45a-5c4f-9f55-789b76c74f44",
       "url": "https://instagram.com/p/Dc0KDOGMIj0",
       "platform": "instagram",
@@ -474,22 +897,6 @@
       "deadline": null
     },
     {
-      "id": "dff50207-91e8-565d-ac45-0231bc72d22e",
-      "url": "https://instagram.com/p/Dd6bBjeEvnl",
-      "platform": "instagram",
-      "topic": "quantum information",
-      "role_hint": "postdoctoral position",
-      "discovered_at": "2026-12-21T21:43:32.645687+00:00",
-      "last_seen": "2026-12-27T18:30:28.035069+00:00",
-      "assessment": "possible_opportunity",
-      "category": "postdoc",
-      "topics": [
-        "quantum optics",
-        "imaging and sensing"
-      ],
-      "deadline": null
-    },
-    {
       "id": "8c5ab696-7d3e-5e19-b351-4c932778cae8",
       "url": "https://instagram.com/p/DenhVaKyurJ",
       "platform": "instagram",
@@ -527,24 +934,6 @@
       "category": "postdoc",
       "topics": [
         "quantum information"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "a526b150-25a1-5dfe-a301-fe9c04230e30",
-      "url": "https://instagram.com/p/Dgm8JmjGPeo",
-      "platform": "instagram",
-      "topic": "quantum optics",
-      "role_hint": "research assistant",
-      "discovered_at": "2026-12-24T19:34:53.489681+00:00",
-      "last_seen": "2026-12-27T18:30:28.035069+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum optics",
-        "integrated photonics",
-        "quantum information",
-        "quantum computing"
       ],
       "deadline": null
     },
@@ -604,82 +993,6 @@
       "topics": [
         "nonlinear optics",
         "ultrafast optics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "9f4a6fe0-e9d3-5c90-8944-db8ffef58ca6",
-      "url": "https://linkedin.com/posts/phdscanner_phd-position-on-terahertz-driven-ultrafast-activity-7391409123285958656-QPIk",
-      "platform": "linkedin",
-      "topic": "ultrafast optics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-06T21:22:26.196286+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "nonlinear optics",
-        "ultrafast optics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "ff864459-cb14-5eff-95e8-ce7de908b9e3",
-      "url": "https://instagram.com/p/Cv9RMqkNlVo",
-      "platform": "instagram",
-      "topic": "nonlinear optics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-06T21:22:26.196286+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "nonlinear optics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "bfdfcc43-690f-591c-a41d-f5840758973a",
-      "url": "https://instagram.com/p/DU5t4AdiZh3",
-      "platform": "instagram",
-      "topic": "integrated photonics",
-      "role_hint": "postdoctoral position",
-      "discovered_at": "2026-12-08T03:02:20.323344+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "integrated photonics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "aadf9c0c-1325-5b2a-9c38-8af3cc7a0255",
-      "url": "https://instagram.com/p/DU5t4dTjzvn",
-      "platform": "instagram",
-      "topic": "integrated photonics",
-      "role_hint": "postdoctoral position",
-      "discovered_at": "2026-12-08T03:02:20.323344+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "integrated photonics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "24ef5425-d745-5fbd-8e0a-a3cf4dfaf3af",
-      "url": "https://x.com/PhdScanner/status/2066732481861353719",
-      "platform": "x",
-      "topic": "quantum optics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-09T00:10:37.645906+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum information"
       ],
       "deadline": null
     },
@@ -793,21 +1106,6 @@
       "deadline": null
     },
     {
-      "id": "da434369-766e-5227-b31c-16bf3c789318",
-      "url": "https://linkedin.com/posts/sphere-ultrafast-photonics_phdopportunity-ultrafastoptics-attosecondscience-activity-7308208688471633925-z4Sh",
-      "platform": "linkedin",
-      "topic": "ultrafast optics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "ultrafast optics"
-      ],
-      "deadline": null
-    },
-    {
       "id": "914783ab-6b1e-58e7-bd62-0105657343dd",
       "url": "https://linkedin.com/posts/ajanta-barh-a873a816_phd-scholarship-in-ultrafast-lasers-and-frequency-activity-7068858529205350401-8DMo",
       "platform": "linkedin",
@@ -824,62 +1122,6 @@
       "deadline": null
     },
     {
-      "id": "229c4273-04be-50fc-bb13-25a882597dd5",
-      "url": "https://instagram.com/p/DcEDaADoiUx",
-      "platform": "instagram",
-      "topic": "integrated photonics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "integrated photonics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "30eb8e39-2a87-5e8b-9cfe-b000d55c018d",
-      "url": "https://instagram.com/p/DgPyrUAouhm",
-      "platform": "instagram",
-      "topic": "nonlinear optics",
-      "role_hint": "research internship",
-      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [],
-      "deadline": null
-    },
-    {
-      "id": "f8790ee0-7e10-5c12-8ab9-d065c400a1ba",
-      "url": "https://instagram.com/p/DgJVQ2JuhXX",
-      "platform": "instagram",
-      "topic": "nonlinear optics",
-      "role_hint": "research internship",
-      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "summer internship or REU",
-      "topics": [],
-      "deadline": null
-    },
-    {
-      "id": "27f65a1f-3790-5af8-83d0-56ed305e3005",
-      "url": "https://x.com/BristolQE/status/1942913180138647597",
-      "platform": "x",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-20T17:50:36.279106+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum information"
-      ],
-      "deadline": null
-    },
-    {
       "id": "7abb37b5-3597-5ff4-93e2-b13a37e62578",
       "url": "https://linkedin.com/posts/ryan-scott-a561672_intern-research-keysight-activity-7042270489381142528-R1XT",
       "platform": "linkedin",
@@ -891,21 +1133,6 @@
       "category": "summer internship or REU",
       "topics": [
         "integrated photonics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "192ef901-93f3-510a-82cd-957416f1d6c9",
-      "url": "https://linkedin.com/posts/abbe-school-of-photonics_researchopportunity-phdpositions-nonlinearoptics-activity-7097121357338951680-6c78",
-      "platform": "linkedin",
-      "topic": "nonlinear optics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-21T21:43:32.645687+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "nonlinear optics"
       ],
       "deadline": null
     },
@@ -966,37 +1193,6 @@
       "deadline": null
     },
     {
-      "id": "2cea96de-5cc3-5e7d-87fa-0e67cc5ea778",
-      "url": "https://x.com/KikeSolanoPhys/status/1732843589007179888",
-      "platform": "x",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-26T18:12:16.443356+00:00",
-      "last_seen": "2026-12-26T18:12:16.443356+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum information",
-        "quantum computing"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "77323eba-f557-5d12-94c5-4b9db21e662c",
-      "url": "https://instagram.com/p/DZHu_pQAN6E",
-      "platform": "instagram",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
-      "last_seen": "2026-12-25T19:22:28.269707+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum information"
-      ],
-      "deadline": null
-    },
-    {
       "id": "504777f4-6239-536c-a80f-2945125655dd",
       "url": "https://linkedin.com/posts/olivier-j-f-martin-b0350a33_open-position-post-doctoral-fellow-nonlinear-activity-7307334403871891457-CGn2",
       "platform": "linkedin",
@@ -1018,19 +1214,6 @@
       "topic": "quantum optics",
       "role_hint": "research internship",
       "discovered_at": "2026-12-09T00:10:37.645906+00:00",
-      "last_seen": "2026-12-25T19:22:28.269707+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [],
-      "deadline": null
-    },
-    {
-      "id": "ce3aa294-1a40-5bd5-a744-a10ba717b5af",
-      "url": "https://instagram.com/p/Dgh3m36m27V",
-      "platform": "instagram",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-12T06:37:52.830316+00:00",
       "last_seen": "2026-12-25T19:22:28.269707+00:00",
       "assessment": "possible_opportunity",
       "category": "doctoral studentship",
@@ -1065,35 +1248,6 @@
       "topics": [
         "quantum optics"
       ],
-      "deadline": null
-    },
-    {
-      "id": "77c0d574-65bd-5cc7-871f-4f214c529d22",
-      "url": "https://instagram.com/p/C_2IaRWsrYT",
-      "platform": "instagram",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-23T19:38:26.807478+00:00",
-      "last_seen": "2026-12-25T19:22:28.269707+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum optics",
-        "quantum information"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "4479539d-ceac-51b4-86e6-a46ed0098fb0",
-      "url": "https://instagram.com/p/DgKEvp6B2cS",
-      "platform": "instagram",
-      "topic": "quantum optics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-25T19:22:28.269707+00:00",
-      "last_seen": "2026-12-25T19:22:28.269707+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [],
       "deadline": null
     },
     {
@@ -1139,21 +1293,6 @@
       "category": "postdoc",
       "topics": [
         "quantum information",
-        "quantum computing"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "33449819-2d09-54d8-9579-00d62e88cc50",
-      "url": "https://instagram.com/p/DgKcfw9F9c4",
-      "platform": "instagram",
-      "topic": "quantum optics",
-      "role_hint": "postdoctoral position",
-      "discovered_at": "2026-12-08T03:02:20.323344+00:00",
-      "last_seen": "2026-12-24T19:34:53.489681+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
         "quantum computing"
       ],
       "deadline": null
@@ -1352,21 +1491,6 @@
       "category": "postdoc",
       "topics": [
         "quantum information",
-        "quantum computing"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "67d4e176-d107-54c3-9075-344ea86e29e1",
-      "url": "https://x.com/PhdScanner/status/1941851289719349636",
-      "platform": "x",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-24T19:34:53.489681+00:00",
-      "last_seen": "2026-12-24T19:34:53.489681+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
         "quantum computing"
       ],
       "deadline": null
@@ -1933,22 +2057,6 @@
       "deadline": null
     },
     {
-      "id": "7a8218af-b206-5174-815c-a5294cd1eb20",
-      "url": "https://linkedin.com/posts/markus-heinrich-a2341718b_phd-position-in-quantum-information-theory-activity-7350528512656629767-SzS0",
-      "platform": "linkedin",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-11T06:40:57.901651+00:00",
-      "last_seen": "2026-12-18T18:12:13.093245+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum information",
-        "quantum computing"
-      ],
-      "deadline": null
-    },
-    {
       "id": "450686c0-7c1b-5f8d-880c-a240e84544d7",
       "url": "https://instagram.com/reel/Db7v_8DvkoW",
       "platform": "instagram",
@@ -1959,68 +2067,6 @@
       "assessment": "possible_opportunity",
       "category": "doctoral studentship",
       "topics": [],
-      "deadline": null
-    },
-    {
-      "id": "a3d42ed5-0048-5325-a0b1-856b41c82927",
-      "url": "https://linkedin.com/posts/remote-job-hub-united-states-of-america_quantuminformation-quantumphysics-physicsjobs-activity-7509537503436034048-CVvG",
-      "platform": "linkedin",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
-      "last_seen": "2026-12-18T18:12:13.093245+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum optics",
-        "quantum information",
-        "imaging and sensing"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "ccd01523-c943-5df8-96fd-d7c6fe41df76",
-      "url": "https://linkedin.com/posts/mplavala_phd-position-in-quantum-information-and-machine-activity-7317791030303477761-pwRe",
-      "platform": "linkedin",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
-      "last_seen": "2026-12-18T18:12:13.093245+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum information"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "106c29da-9549-56ed-8788-d81de612fa5d",
-      "url": "https://linkedin.com/posts/wacqt_openposition-wacqt-activity-7440484376997482496-Enfk",
-      "platform": "linkedin",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
-      "last_seen": "2026-12-18T18:12:13.093245+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum information"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "17ac5d27-b618-5080-99c4-f1fce4869fdd",
-      "url": "https://linkedin.com/posts/department-of-physics-lund-university_phd-quantumphysics-quantuminformation-activity-7439609692299108353-efEU",
-      "platform": "linkedin",
-      "topic": "quantum information",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-18T18:12:13.093245+00:00",
-      "last_seen": "2026-12-18T18:12:13.093245+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum information"
-      ],
       "deadline": null
     },
     {
@@ -2185,21 +2231,6 @@
       "last_seen": "2026-12-16T21:50:08.128658+00:00",
       "assessment": "possible_opportunity",
       "category": "doctoral studentship",
-      "topics": [
-        "quantum computing"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "1700185d-a3af-599c-aa87-f37d50d16a4e",
-      "url": "https://linkedin.com/posts/othmane-bouhali-769b445b_research-assistant-position-in-quantum-computing-activity-7497858221324386304-ac7t",
-      "platform": "linkedin",
-      "topic": "quantum information",
-      "role_hint": "research assistant",
-      "discovered_at": "2026-12-16T21:50:08.128658+00:00",
-      "last_seen": "2026-12-16T21:50:08.128658+00:00",
-      "assessment": "possible_opportunity",
-      "category": "research assistantship",
       "topics": [
         "quantum computing"
       ],
@@ -2401,166 +2432,6 @@
       "category": "doctoral studentship",
       "topics": [
         "quantum computing"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "4b431422-90fd-5927-893f-dd6c6cd6a095",
-      "url": "https://linkedin.com/posts/mkues_phd-opportunities-in-photonics-quantum-activity-7384491521175257088-3K6O",
-      "platform": "linkedin",
-      "topic": "integrated photonics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [],
-      "deadline": null
-    },
-    {
-      "id": "5c5fa20c-d2d8-5c6e-a3bc-a90c55b04479",
-      "url": "https://instagram.com/p/DfChBNoFIU8",
-      "platform": "instagram",
-      "topic": "quantum information",
-      "role_hint": "research internship",
-      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [],
-      "deadline": null
-    },
-    {
-      "id": "413e22fb-1208-52b8-b587-b44c4e3832c3",
-      "url": "https://instagram.com/p/DgNbjeUlrCT",
-      "platform": "instagram",
-      "topic": "quantum information",
-      "role_hint": "research internship",
-      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "undergraduate research",
-      "topics": [
-        "quantum information",
-        "quantum computing"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "372e300c-6540-5ebd-9382-9d2c2f938093",
-      "url": "https://instagram.com/p/DeeSSWbse2U",
-      "platform": "instagram",
-      "topic": "quantum optics",
-      "role_hint": "research internship",
-      "discovered_at": "2026-12-05T16:12:48.612236+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "summer internship or REU",
-      "topics": [
-        "quantum information"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "e0e4ec5e-238d-5550-8b8d-4009793b0962",
-      "url": "https://instagram.com/reel/Dd1SORMysxl",
-      "platform": "instagram",
-      "topic": "integrated photonics",
-      "role_hint": "research internship",
-      "discovered_at": "2026-12-09T00:10:37.645906+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [],
-      "deadline": null
-    },
-    {
-      "id": "17acfed0-4b7d-5022-9d6b-6e483e08fbf1",
-      "url": "https://linkedin.com/posts/hanna-le-jeannic-18a3b5206_postdoc-hiring-quantumoptics-activity-7524405709363503105-jsuK",
-      "platform": "linkedin",
-      "topic": "nonlinear optics",
-      "role_hint": "postdoctoral position",
-      "discovered_at": "2026-12-13T05:17:06.830854+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "postdoc",
-      "topics": [
-        "quantum optics",
-        "nonlinear optics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "89f616a5-c0fe-5c94-a1e5-47f7f496901c",
-      "url": "https://linkedin.com/posts/nnf-quantum-computing-programme-nqcp_phdposition-quantumtechnologies-nanofabrication-activity-7365654252196683777-4uQl",
-      "platform": "linkedin",
-      "topic": "quantum optics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-14T04:28:02.710684+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "quantum optics",
-        "quantum computing"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "f8c99281-937c-579c-b038-97caa32d20fc",
-      "url": "https://linkedin.com/posts/mahdi-soudi_postdoc-phd-hiring-activity-7480765156243775488-52cj",
-      "platform": "linkedin",
-      "topic": "quantum optics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-14T04:28:02.710684+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "postdoc",
-      "topics": [
-        "quantum optics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "0985f25f-cc1a-5e74-b76d-54375571b0e4",
-      "url": "https://linkedin.com/posts/safakathkaruthedath_postdoc-position-in-oled-research-at-tsinghua-activity-7028629503841030144-D3YV",
-      "platform": "linkedin",
-      "topic": "ultrafast optics",
-      "role_hint": "postdoctoral position",
-      "discovered_at": "2026-12-14T04:28:02.710684+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "postdoc",
-      "topics": [
-        "ultrafast optics"
-      ],
-      "deadline": null
-    },
-    {
-      "id": "b37d0f66-3ea0-5532-86ee-5abd108af314",
-      "url": "https://x.com/ICFOnians/status/2016783515774329075",
-      "platform": "x",
-      "topic": "integrated photonics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-14T04:28:02.710684+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [],
-      "deadline": null
-    },
-    {
-      "id": "9a2003e4-dce4-568f-944b-a5a74b159d86",
-      "url": "https://x.com/upvntc/status/2001976480331706547",
-      "platform": "x",
-      "topic": "integrated photonics",
-      "role_hint": "PhD position",
-      "discovered_at": "2026-12-14T04:28:02.710684+00:00",
-      "last_seen": "2026-12-14T04:28:02.710684+00:00",
-      "assessment": "possible_opportunity",
-      "category": "doctoral studentship",
-      "topics": [
-        "imaging and sensing"
       ],
       "deadline": null
     }
